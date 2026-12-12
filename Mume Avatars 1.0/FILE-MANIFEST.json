@@ -5,9 +5,199 @@
     "sha256": "9a283d7e3435f155f8947e6580f1106909e79cabda93c9e5602fcf09ae586e5b"
   },
   {
+    "path": "For Review/Alternatives/Dwarf-F-Firebeard.png",
+    "size_bytes": 129714,
+    "sha256": "48f64b93aba6d745ef77be9c5182d2f5e40d25851db7f0a80dce8af6960fb3bc"
+  },
+  {
+    "path": "For Review/Bear-F-Beorning.png",
+    "size_bytes": 130512,
+    "sha256": "3a4eb8176522c43fc165a593f5794386679ed58b2915812277b978243cdc46d2"
+  },
+  {
+    "path": "For Review/Bear-M-Beorning.png",
+    "size_bytes": 127825,
+    "sha256": "f17085a29a56abe50d7dd4933c2cc2131fcf5dbca3efcbaeae77d72436bf749f"
+  },
+  {
+    "path": "For Review/Dwarf-F-Firebeard.png",
+    "size_bytes": 2772244,
+    "sha256": "bc5313ac6508c28cace2fd363fda79b27d069553647d24f5a7ff7ed7d9337499"
+  },
+  {
+    "path": "For Review/Dwarf-M-Firebeard.png",
+    "size_bytes": 136861,
+    "sha256": "601072615e405117cd13215ce6217edcf78a09274ebe9812b0747f1deed556d9"
+  },
+  {
+    "path": "For Review/Dwarf-M-Longbeard.png",
+    "size_bytes": 107795,
+    "sha256": "27488e249b4546f1f38b6b528e04391c334f602c67f4d885bdbef0579925fdce"
+  },
+  {
+    "path": "For Review/Elf-F-Noldor.png",
+    "size_bytes": 134305,
+    "sha256": "f31010af2bc089fd6bfb5882dec139295ed0b22f0ee9ad9e8979082a12e54323"
+  },
+  {
+    "path": "For Review/Elf-F-Silvan.png",
+    "size_bytes": 141488,
+    "sha256": "a9f02ea80c93974a3eaa2fdda818f75f8c879b8b84ea68ad2a6c63a4cf9390b6"
+  },
+  {
+    "path": "For Review/Elf-F-Sindar.png",
+    "size_bytes": 115177,
+    "sha256": "67b95ea38ef894c8ea85d819adaa23f4f66d845c9b52b1faddc5228a0c844a56"
+  },
+  {
+    "path": "For Review/Elf-M-Noldor.png",
+    "size_bytes": 135984,
+    "sha256": "ae425fc93c6aee481bdc927cd7cb0be7a8757c98912f5bd56731193bc34e7eaf"
+  },
+  {
+    "path": "For Review/Elf-M-Silvan.png",
+    "size_bytes": 107390,
+    "sha256": "19e2f3f5be7cd01215dcf892616a0e92b0ee5bd62da371e1f1a32eedb014c7fa"
+  },
+  {
+    "path": "For Review/Elf-M-Sindar.png",
+    "size_bytes": 94598,
+    "sha256": "484588060ce7320933bbf711fa1d7b7d43851b1fd8934550127a12ba1b5c9cfe"
+  },
+  {
+    "path": "For Review/Hobbit-F-Fallohide.png",
+    "size_bytes": 104606,
+    "sha256": "2385616ba09f1c36e1180fb51ae7c8ccd453150018b4b8d241cc1030ea3a83bb"
+  },
+  {
+    "path": "For Review/Hobbit-F-Harfoot.png",
+    "size_bytes": 118731,
+    "sha256": "a9d7c8dd31c75215f8c03a9e629fc7223f8dbd8b4358a4a17b992aa7b645878e"
+  },
+  {
+    "path": "For Review/Hobbit-M-Fallohide.png",
+    "size_bytes": 115219,
+    "sha256": "5140cf99a835c7302ee88461c16751dc17a7de7e40d9f1ba22602afe9fdb7d95"
+  },
+  {
+    "path": "For Review/Hobbit-M-Harfoot.png",
+    "size_bytes": 128000,
+    "sha256": "442bfc8dc8b5e6219492095b9084842b4f16259aa64a1a70fdc03960461cfc84"
+  },
+  {
+    "path": "For Review/Hobbit-M-Stoor.png",
+    "size_bytes": 128776,
+    "sha256": "813908e4dd717db655771dbc9b017edd86a807f8f7ff2bf1716769e30100e87c"
+  },
+  {
+    "path": "For Review/Human-F-Beorning.png",
+    "size_bytes": 127035,
+    "sha256": "1eca2d51960a49d233b2c91d767e660bd699f40df7f6b017f3e014596ef6690e"
+  },
+  {
+    "path": "For Review/Human-F-BlackNumenorean.png",
+    "size_bytes": 112894,
+    "sha256": "bebb2fe2725c8a29f7237209e7d91286a7c86ff8896fd08918eaca33354e5b48"
+  },
+  {
+    "path": "For Review/Human-F-Rohirrim.png",
+    "size_bytes": 122880,
+    "sha256": "e44bf5b122e4eb72d94ebe4a7d2870efe4afe7bd954c773548ce727b7914be76"
+  },
+  {
+    "path": "For Review/Human-M-Beorning.png",
+    "size_bytes": 135230,
+    "sha256": "b7fefe8d45b3f991a35f3e9112c3f070a0988ea16bf18d08f18040d974ad06ca"
+  },
+  {
+    "path": "For Review/Human-M-BlackNumenorean.png",
+    "size_bytes": 117279,
+    "sha256": "d742e4e6ff0a067b666aa611e3bcf0e14120af1f8ff4cf13a59baa9b6b1e1e3e"
+  },
+  {
+    "path": "For Review/Human-M-Rohirrim.png",
+    "size_bytes": 108803,
+    "sha256": "d64ff24f5dd3048dcc1cf1ebf181741277b22fc157f8978d414221ee831aa3e1"
+  },
+  {
+    "path": "For Review/Orc-F-Morruhk.png",
+    "size_bytes": 104215,
+    "sha256": "d213835ec4463159720cf0eaafafe4e78bca8e1f7c9630fd6464a63135573b1d"
+  },
+  {
+    "path": "For Review/Orc-F-Tarkhnarb.png",
+    "size_bytes": 106675,
+    "sha256": "3724791f1d5b156670bfd7b175b2cde0c22d121f41e481be2945ea925afa6324"
+  },
+  {
+    "path": "For Review/Orc-F-Zaugurz.png",
+    "size_bytes": 120987,
+    "sha256": "a0a6273e0b206b854efea24613c1a301344c4818bcea1a5161391c6b9cccfea9"
+  },
+  {
+    "path": "For Review/Orc-M-Morruhk.png",
+    "size_bytes": 110402,
+    "sha256": "de194f5ef978bf6dce21e6425105634633a25016dad9d82cba49160bdcb5fabb"
+  },
+  {
+    "path": "For Review/Orc-M-Tarkhnarb.png",
+    "size_bytes": 106522,
+    "sha256": "8bbbc71a89b506ebf78efe9b32c3ad642533e765b4714ab301836054311c7955"
+  },
+  {
+    "path": "For Review/Orc-M-Zaugurz.png",
+    "size_bytes": 125809,
+    "sha256": "4667ca679bdabd23fd572e6e8771900b874fcd84845cb41d73e28d408112a6fb"
+  },
+  {
+    "path": "For Review/README.md",
+    "size_bytes": 5573,
+    "sha256": "bfc3cc380b0950e6dffac297a312bd4665376ff52955d3424646bcec54bc0b19"
+  },
+  {
+    "path": "For Review/Troll-F-Cave.png",
+    "size_bytes": 133439,
+    "sha256": "78542aa054c81af151cd83d3de98e89c35634bded03c84157a1a80a3cbcf3bb2"
+  },
+  {
+    "path": "For Review/Troll-F-Hill.png",
+    "size_bytes": 130435,
+    "sha256": "e44a7147d0d87c9b6e65a0842f82bfec70f78e004992eb50e073034edef23448"
+  },
+  {
+    "path": "For Review/Troll-F-Mountain.png",
+    "size_bytes": 131243,
+    "sha256": "461fd1e275e8e716757a6c716630725bb81dfc6913dbe1929c6fc4464a208d8b"
+  },
+  {
+    "path": "For Review/Troll-M-Cave.png",
+    "size_bytes": 135713,
+    "sha256": "f08bed8c1720db7f5ca543eab6f8081423e13563da9367aa247f4e5580faca93"
+  },
+  {
+    "path": "For Review/Troll-M-Hill.png",
+    "size_bytes": 130876,
+    "sha256": "898c34b315619c562881cde3c2bf6811d827d74302bef4e54f0afda145f9fd6f"
+  },
+  {
+    "path": "For Review/Troll-M-Mountain.png",
+    "size_bytes": 127984,
+    "sha256": "f442c02ac1118f06c06e2e5e42147b8f016766adf3d629bb59e3643dc58bce0e"
+  },
+  {
+    "path": "For Review/review-candidates.csv",
+    "size_bytes": 36217,
+    "sha256": "4193d578c9ddba5c35d7cbf3097623153562238448a35b3ca81844ab14e27127"
+  },
+  {
+    "path": "For Review/review-candidates.json",
+    "size_bytes": 43901,
+    "sha256": "83d1de5459fbe789ff86636993e784e7d91baefe93bc1fc82ebe23fe3a5b117e"
+  },
+  {
     "path": "README.md",
-    "size_bytes": 3122,
-    "sha256": "51335361de7629e9360f8782667907cfd0496096d127b2cedcc7ca2895c97044"
+    "size_bytes": 3471,
+    "sha256": "734b4f5df3bd7c71c6118eed7b4fade66d4783a893db02bb76c84a8268c0ee81"
   },
   {
     "path": "images/Dwarf-F-Firebeard-initial.png",

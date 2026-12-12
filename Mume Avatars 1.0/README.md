@@ -4,6 +4,10 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 
 **Start with [AVATAR-STANDARD.md](AVATAR-STANDARD.md).** It records the approved tight crop and the requirements for all future character portraits.
 
+## Candidates ready for review
+
+[For Review](For%20Review/README.md) contains 34 race-gender-subrace named candidates, with source/edit notes and the approved bearded Firebeard as the primary female Firebeard. The older beardless source is retained under Alternatives.
+
 ## Approved image
 
 ![Approved female Firebeard — tight crop](images/Dwarf-F-Firebeard.png)
@@ -26,8 +30,8 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 | `images/manifest.json` | Generated image provenance, dimensions, alpha checks and hashes |
 | `tools/build_report.py` | Rebuilds the research files from the recorded category data |
 | `tools/package_outputs.py` | Validates and rebuilds the accompanying ZIP archive |
-| `FILE-MANIFEST.json` | SHA-256 and size of each unpacked package file |
-| `mume-token-research-and-prompts.zip` | Complete package archive, excluding itself |
+| `FILE-MANIFEST.json` | SHA-256 and size of current unpacked package files, including For Review |
+| `mume-token-research-and-prompts.zip` | Initial conversation-package snapshot; later For Review copies are in the repository separately |
 
 ## Status
 
