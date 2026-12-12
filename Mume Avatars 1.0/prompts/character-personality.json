@@ -1,0 +1,322 @@
+{
+  "scope": "Player character race/subrace portraits only; companion mobs retain their separate full-body standard.",
+  "status": "Proposed illustrative direction, not a claim about every member or a new lore assertion.",
+  "variation_policy": "Each cue describes one individual. Male/female slots share cultural context and equal agency but have independent moods and poses. Keep the approved tight crop and subtle expressions. Existing and approved images are not queued for regeneration solely for these cues.",
+  "categories": {
+    "eriadorian": {
+      "theme": "Roadside hospitality, resourcefulness and practical familiarity with travellers.",
+      "M": {
+        "subtext": "He has heard many travellers tell tall stories and is enjoying this one without quite believing it.",
+        "expression": "A small crooked smile and one faintly raised brow.",
+        "posture": "Head turned slightly left; shoulders relaxed and gently uneven.",
+        "gaze": "Meeting the viewer with amused attention."
+      },
+      "F": {
+        "subtext": "She is deciding how to solve a small travelling mishap and already has a workable answer.",
+        "expression": "Thoughtful concentration with the beginning of a reassuring smile.",
+        "posture": "Almost frontal, chin slightly lowered, shoulders settled.",
+        "gaze": "Looking just to the right of the viewer."
+      }
+    },
+    "dunadan": {
+      "theme": "Long memory, responsibility and patient endurance on the road.",
+      "M": {
+        "subtext": "He has kept a long watch and finds quiet reassurance in a companion arriving safely.",
+        "expression": "Weariness around the eyes softened by restrained relief.",
+        "posture": "A modest rightward turn with an upright neck and level shoulders.",
+        "gaze": "Returning the viewer’s gaze steadily."
+      },
+      "F": {
+        "subtext": "She has made a difficult decision and is ready to carry its responsibility without making a display.",
+        "expression": "Grave resolve, lips resting naturally, brow unknotted.",
+        "posture": "Head a little left of centre, chin level, one shoulder slightly forward.",
+        "gaze": "Focused just beyond the viewer’s left shoulder."
+      }
+    },
+    "rohirrim": {
+      "theme": "Straightforward pride, generosity and an open-air travelling life.",
+      "M": {
+        "subtext": "He has just recognised an old riding companion across the road.",
+        "expression": "A restrained welcoming grin that reaches the eyes.",
+        "posture": "Chin slightly lifted, head turned a little right, shoulders open.",
+        "gaze": "Looking near the viewer as recognition settles."
+      },
+      "F": {
+        "subtext": "She is listening to an uncertain plan and quietly measuring whether it will hold up.",
+        "expression": "An assessing half-squint with the slightest dry smile.",
+        "posture": "Head tilted a few degrees left, sturdy shoulders nearly level.",
+        "gaze": "Direct and candid eye contact."
+      }
+    },
+    "beorning": {
+      "theme": "Self-reliance, plain dealing and the assurance of considerable strength.",
+      "M": {
+        "subtext": "He would rather let a visitor finish speaking than waste words interrupting.",
+        "expression": "Patient interest beneath heavy brows, mouth at ease.",
+        "posture": "Square shoulders with the head inclined slightly forward.",
+        "gaze": "A grounded, attentive look towards the viewer."
+      },
+      "F": {
+        "subtext": "She knows she can handle the difficult part of the journey and is quietly amused by the fuss.",
+        "expression": "A subtle lopsided smile and bright, confident eyes.",
+        "posture": "Head gently rightward, shoulders settled in a loose asymmetry.",
+        "gaze": "Glancing back towards the viewer."
+      }
+    },
+    "bn": {
+      "theme": "Inherited dignity and a guarded traveller’s sense of purpose.",
+      "M": {
+        "subtext": "He intends to choose his words carefully before revealing what he wants.",
+        "expression": "Contained calculation with a faint crease between the brows.",
+        "posture": "Chin slightly tucked, head turned left, shoulders composed.",
+        "gaze": "An oblique look held close to the viewer’s direction."
+      },
+      "F": {
+        "subtext": "She has noticed an unexpected detail and finds it more interesting than she intends to show.",
+        "expression": "A tiny lift at one corner of the mouth and a questioning brow.",
+        "posture": "Near frontal with a slight rightward head tilt and poised shoulders.",
+        "gaze": "Appraising the viewer with quiet curiosity."
+      }
+    },
+    "noldor": {
+      "theme": "Cultivated curiosity and pride in careful understanding and workmanship.",
+      "M": {
+        "subtext": "He has just spotted the small detail that makes a difficult problem fit together.",
+        "expression": "Absorbed satisfaction with a minute, thoughtful smile.",
+        "posture": "Head angled slightly down and right; shoulders lightly offset.",
+        "gaze": "Looking just beside the viewer as if considering the answer."
+      },
+      "F": {
+        "subtext": "She is hearing an unfamiliar account and wants to understand exactly how it happened.",
+        "expression": "An inquisitive lift of the brow and an attentive, relaxed mouth.",
+        "posture": "Head tilted a few degrees left with an erect, unforced bearing.",
+        "gaze": "A clear, intent gaze close to direct eye contact."
+      }
+    },
+    "sindar": {
+      "theme": "Composure, attentive fellowship and experience of long journeys.",
+      "M": {
+        "subtext": "He allows a moment of silence before offering an answer that has taken time to consider.",
+        "expression": "Reflective stillness with a trace of melancholy around the eyes.",
+        "posture": "A small leftward turn, chin level, shoulders resting evenly.",
+        "gaze": "Looking a little past the viewer’s right side."
+      },
+      "F": {
+        "subtext": "She recognises a familiar melody in someone’s words and is privately delighted.",
+        "expression": "A gentle, knowing smile with softened eyelids.",
+        "posture": "Almost frontal, head inclined slightly right, one shoulder eased back.",
+        "gaze": "A warm gaze returning to the viewer."
+      }
+    },
+    "silvan": {
+      "theme": "Woodland attentiveness, ease of movement and a quick awareness of small changes.",
+      "M": {
+        "subtext": "He has noticed a harmless rustle before anyone else and is deciding whether to mention it.",
+        "expression": "Quick interest and a restrained hint of amusement.",
+        "posture": "Head turned a little right; shoulders suggest a lightly paused turn.",
+        "gaze": "Looking just outside the viewer’s left edge."
+      },
+      "F": {
+        "subtext": "She pauses to listen because the ordinary sounds around her have changed.",
+        "expression": "Quiet concentration, eyes attentive, lips softly closed.",
+        "posture": "Chin subtly lowered, slight leftward head tilt, relaxed shoulders.",
+        "gaze": "A near-frontal gaze aimed just beyond the viewer."
+      }
+    },
+    "halfelf": {
+      "theme": "Ease between different traditions and an individual traveller’s curiosity.",
+      "M": {
+        "subtext": "He is weighing two good suggestions and can see a little wisdom in each.",
+        "expression": "Thoughtful hesitation with an almost-smile.",
+        "posture": "Near frontal, head slightly tilted right, shoulders gently uneven.",
+        "gaze": "Moving his attention back towards the viewer."
+      },
+      "F": {
+        "subtext": "She has found common ground with a stranger and is inviting the conversation to continue.",
+        "expression": "An easy, direct smile kept small and natural.",
+        "posture": "Head a little left of centre, shoulders open without a posed stance.",
+        "gaze": "Engaged eye contact with the viewer."
+      }
+    },
+    "longbeard": {
+      "theme": "Durability, remembered journeys and pride in keeping promises.",
+      "M": {
+        "subtext": "He has seen a setback like this before and trusts that steady work will get them through.",
+        "expression": "Weathered patience with a barely visible reassuring smile.",
+        "posture": "Chin level above the beard, small rightward turn, solid shoulders.",
+        "gaze": "Looking calmly towards the viewer."
+      },
+      "F": {
+        "subtext": "She is silently checking that every part of a plan has been properly thought through.",
+        "expression": "Measured scrutiny with one brow fractionally lifted.",
+        "posture": "A slight forward inclination, head turned a little left, shoulders firm.",
+        "gaze": "An attentive, direct look that suggests she expects an answer."
+      }
+    },
+    "firebeard": {
+      "theme": "Liveliness, exacting pride and a quick spark of determination.",
+      "M": {
+        "subtext": "He has been told a task is difficult and is more interested in trying it than discussing it.",
+        "expression": "Eager determination with a small challenging grin.",
+        "posture": "Chin a touch raised, head angled left, one shoulder subtly forward.",
+        "gaze": "A bright, direct gaze at the viewer."
+      },
+      "F": {
+        "subtext": "She has just finished something demanding and is enjoying the satisfaction before moving on.",
+        "expression": "Quiet triumph in a restrained half-smile and keen eyes.",
+        "posture": "A gentle rightward turn, head level, shoulders relaxed after effort.",
+        "gaze": "Looking back towards the viewer with assured warmth."
+      }
+    },
+    "broadbeam": {
+      "theme": "Deliberate judgement, dependable strength and care in what is made to last.",
+      "M": {
+        "subtext": "He is testing an idea against experience before committing himself to it.",
+        "expression": "Patient scepticism conveyed by a mild narrowing of the eyes.",
+        "posture": "Heavy shoulders level, head nearly frontal with a slight downward angle.",
+        "gaze": "Studying the viewer without a confrontational stare."
+      },
+      "F": {
+        "subtext": "She is content that the preparations are sound and has time to enjoy the company.",
+        "expression": "A slow, understated smile and settled eyes.",
+        "posture": "Very broad shoulders at rest, head turned a little left, chin level.",
+        "gaze": "A sociable gaze just to the viewer’s right."
+      }
+    },
+    "harfoot": {
+      "theme": "Everyday sociability and an observant, practical approach to unfamiliar roads.",
+      "M": {
+        "subtext": "He has a useful shortcut to suggest but is waiting for the right moment to chime in.",
+        "expression": "Conspiratorial good humour with a tiny closed-mouth grin.",
+        "posture": "Head tipped slightly forward and right, compact shoulders loosely settled.",
+        "gaze": "Looking up towards the viewer with lively attention."
+      },
+      "F": {
+        "subtext": "She is taking stock of unfamiliar company and deciding who can be relied upon.",
+        "expression": "Shrewd curiosity with a lightly raised eyebrow.",
+        "posture": "Small leftward turn, chin level, one shoulder slightly higher.",
+        "gaze": "A frank, evaluative look towards the viewer."
+      }
+    },
+    "stoor": {
+      "theme": "Practical steadiness and a resourceful life close to rivers and marshes.",
+      "M": {
+        "subtext": "He is working out whether the next stretch will be troublesome and refuses to hurry the judgement.",
+        "expression": "Good-natured doubt with a lightly pursed mouth.",
+        "posture": "Broad shoulders settled low, head slightly left and chin tucked.",
+        "gaze": "Looking a little to the viewer’s right."
+      },
+      "F": {
+        "subtext": "She has decided the weather is manageable and is ready to get on with the day.",
+        "expression": "Brisk optimism with a restrained smile and purposeful eyes.",
+        "posture": "Head held level with a slight rightward turn, sturdy shoulders open.",
+        "gaze": "Looking directly towards the viewer."
+      }
+    },
+    "fallohide": {
+      "theme": "An interest in travel and a readiness to explore beyond familiar company.",
+      "M": {
+        "subtext": "He has caught sight of something new along the road and wants to know its story.",
+        "expression": "Wonder tempered by adult confidence, with lifted brows.",
+        "posture": "Chin slightly raised, head turned right, narrow shoulders relaxed.",
+        "gaze": "Gazing just beyond the viewer’s left side."
+      },
+      "F": {
+        "subtext": "She is considering an interesting detour and already suspects it will be worth the trouble.",
+        "expression": "A quietly mischievous half-smile.",
+        "posture": "Head tilted a few degrees left, one shoulder gently forward.",
+        "gaze": "A knowing glance back at the viewer."
+      }
+    },
+    "tarkhnarb": {
+      "theme": "A group traveller’s practical judgement and sharp awareness of shared risks.",
+      "M": {
+        "subtext": "He is listening for the useful part of a boast and is not easily impressed.",
+        "expression": "Dry scepticism with one brow lowered and the mouth restrained.",
+        "posture": "Head slightly right, chin lowered, compact shoulders braced evenly.",
+        "gaze": "A sidelong look near the viewer."
+      },
+      "F": {
+        "subtext": "She has worked out what the group needs next and expects the others to keep up.",
+        "expression": "Businesslike confidence with a faintly impatient brow.",
+        "posture": "Nearly frontal, chin level, one shoulder subtly advanced.",
+        "gaze": "An intent look straight towards the viewer."
+      }
+    },
+    "morruhk": {
+      "theme": "A distinctive tribal identity and an experienced animal-handler’s attention to small signals.",
+      "M": {
+        "subtext": "He has noticed a change in the air and is listening before deciding what it means.",
+        "expression": "Concentrated interest, nostrils slightly attentive, mouth at rest.",
+        "posture": "Head turned a little left and subtly inclined forward, shoulders loose.",
+        "gaze": "Focused just outside the viewer’s right shoulder."
+      },
+      "F": {
+        "subtext": "She has recognised a familiar sign and privately enjoys being first to understand it.",
+        "expression": "A contained, wry smile with an alert eye line.",
+        "posture": "Chin a fraction raised, head tilted right, shoulders settled asymmetrically.",
+        "gaze": "A brief appraising glance towards the viewer."
+      }
+    },
+    "zaugurz": {
+      "theme": "Self-reliance and the economy of someone accustomed to a hard northern journey.",
+      "M": {
+        "subtext": "He is conserving his attention for the next difficult stretch rather than dwelling on the last.",
+        "expression": "Tired resolve with relaxed lips and an unwavering brow.",
+        "posture": "Level chin, small leftward turn, shoulders held close and steady.",
+        "gaze": "Looking just past the viewer into the near distance."
+      },
+      "F": {
+        "subtext": "She has judged a stranger capable and gives the smallest sign of acknowledgement.",
+        "expression": "Guarded respect with a nearly imperceptible softening around the eyes.",
+        "posture": "Near frontal, chin slightly lowered, one shoulder eased back.",
+        "gaze": "Brief, level eye contact with the viewer."
+      }
+    },
+    "cave": {
+      "theme": "Immense physical presence expressed through unhurried, individual reactions.",
+      "M": {
+        "subtext": "He is considering an unfamiliar sound and has no intention of rushing his conclusion.",
+        "expression": "Puzzled attention beneath a heavy brow, mouth loosely closed.",
+        "posture": "Huge head inclined slightly right, massive shoulders at ease.",
+        "gaze": "Looking a little to the viewer’s left."
+      },
+      "F": {
+        "subtext": "She finds a companion’s predicament mildly amusing but has not decided whether to help.",
+        "expression": "A slow, restrained smirk and one subtly lifted brow.",
+        "posture": "Small leftward head turn, chin level, one broad shoulder slightly forward.",
+        "gaze": "A sideways glance returning towards the viewer."
+      }
+    },
+    "hill": {
+      "theme": "Weathered confidence and a broad, grounded physical presence.",
+      "M": {
+        "subtext": "He is satisfied with the day’s progress and sees no reason to announce it.",
+        "expression": "Quiet contentment in relaxed eyes and a faint mouth-corner lift.",
+        "posture": "Head almost frontal, chin a touch raised, heavy shoulders resting low.",
+        "gaze": "A steady gaze near the viewer."
+      },
+      "F": {
+        "subtext": "She is giving a doubtful suggestion one more moment of consideration.",
+        "expression": "Measured suspicion with a small crease at the brow.",
+        "posture": "Head angled slightly down and right, shoulders square but unforced.",
+        "gaze": "Looking directly at the viewer from under the brow."
+      }
+    },
+    "mountain": {
+      "theme": "Enormous strength and restless energy given an individual, readable temperament.",
+      "M": {
+        "subtext": "He is eager to tackle the obstacle ahead and expects it to move.",
+        "expression": "Contained anticipation with a tight, confident grin.",
+        "posture": "High-browed head turned slightly left, chin level, one shoulder forward.",
+        "gaze": "A direct, challenging gaze kept short of a glare."
+      },
+      "F": {
+        "subtext": "She is impatient with delay but is listening for a reason worth waiting.",
+        "expression": "Restrained impatience with a questioning brow and a relaxed jaw.",
+        "posture": "Head tipped a few degrees right, chin slightly lowered, shoulders firm.",
+        "gaze": "An assessing look just to the viewer’s left."
+      }
+    }
+  }
+}

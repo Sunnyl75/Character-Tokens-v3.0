@@ -51,6 +51,10 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 | `FILE-MANIFEST.json` | SHA-256 and size of current unpacked package files, including For Review |
 | `mume-token-research-and-prompts.zip` | Initial conversation-package snapshot; later For Review copies are in the repository separately |
 
+## Character personality
+
+All 42 player portrait prompts now include individual personality subtext, expression, posture and gaze. [Personality cues](prompts/character-personality.json) provide subtle variety within the approved tight crop; the CSV, JSON, Markdown plan and visual report carry the same cues. These are individual art choices informed by cultural context, not claims of uniform racial temperament. Existing and approved images are not queued for regeneration solely for this update.
+
 ## Status
 
 The approved female Firebeard is the first generated character in this set. The other category prompts are preparation for later image generation. Current workload: **9 direct reuses, 23 adaptations, 10 new portraits** across 42 slots, plus two existing bear-form reuses.

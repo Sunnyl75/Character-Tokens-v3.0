@@ -1,8 +1,8 @@
 [
   {
     "path": "AVATAR-STANDARD.md",
-    "size_bytes": 4193,
-    "sha256": "ff4e01f9ff6a14048dd50bb3c9821b090de2704803dbd5b8c9376d7907804a4f"
+    "size_bytes": 4965,
+    "sha256": "641ed871936ade8ba918c581f08d9d3c9f6e3cacf2f06b5350a0d396554f3975"
   },
   {
     "path": "For Review/Alternatives/Dwarf-F-Firebeard.png",
@@ -401,8 +401,8 @@
   },
   {
     "path": "KILO-STARTER.md",
-    "size_bytes": 8898,
-    "sha256": "066bb579a839817a9a1e5866790080a53397b6744b9cc386a6c4542f827d91b7"
+    "size_bytes": 9520,
+    "sha256": "b0e008626cefcf7830069d1ba58a0b3f3dca18ca2728990ab619f8fb3bf68ae3"
   },
   {
     "path": "MOB-IMAGE-STANDARD.md",
@@ -416,8 +416,8 @@
   },
   {
     "path": "README.md",
-    "size_bytes": 5387,
-    "sha256": "33cb40d2e85fd5455bc2d0aee997e8db45cfc03b24fc8fa6001dea7db3a3a73e"
+    "size_bytes": 5887,
+    "sha256": "59fe33ecce6b3fac9577ffad18c3dd50b5fb13d14b230fcb406fd755aed2ba88"
   },
   {
     "path": "images/Dwarf-F-Firebeard-initial.png",
@@ -441,8 +441,13 @@
   },
   {
     "path": "prompts/STYLE-PROMPT.md",
-    "size_bytes": 2771,
-    "sha256": "13e15e9929abd18aafc557e026255d35dcfc95443526fab627bcc3f439804a35"
+    "size_bytes": 3486,
+    "sha256": "df341ce48fc2254bc9b92c53651094361e84c899132762aaa8b4c44ef89dcd63"
+  },
+  {
+    "path": "prompts/character-personality.json",
+    "size_bytes": 18092,
+    "sha256": "2fbf70f1fb86fdcc4b38f3959885b5552088d0dac383eed240a4af6a3b4ec0f2"
   },
   {
     "path": "prompts/missing-mob-prompts.csv",
@@ -451,13 +456,13 @@
   },
   {
     "path": "prompts/mume-subrace-plan.json",
-    "size_bytes": 195370,
-    "sha256": "51f1073a62de17e69a9b0f2fdf725522be2e4582efb513e514931be9474ec69f"
+    "size_bytes": 257880,
+    "sha256": "39e60b5dc3f358fab718c43122b60d309afc1d852e807f3f93fe8cc0eef110f5"
   },
   {
     "path": "prompts/mume-subrace-prompts.csv",
-    "size_bytes": 150409,
-    "sha256": "f1a4cf88b8b39efd7b2602a304c75b8377e58d54d30ea7a07d38a68a23c36e41"
+    "size_bytes": 205254,
+    "sha256": "8157d13bfa413c458ccf3033e3db1d6041de619ce3378b73f1e250785e28633a"
   },
   {
     "path": "research/COMPANION-MOB-REVIEW.md",
@@ -536,13 +541,13 @@
   },
   {
     "path": "research/mume-subrace-portrait-plan.md",
-    "size_bytes": 188578,
-    "sha256": "3a3a184e3ca3364f93f2476913e365e2fd3461fb88ec222e17ae029f1498bb26"
+    "size_bytes": 247765,
+    "sha256": "23dbbe17f10cbfec8b5f16a2a006ad570b4b91268e62cab334c57f1eab757b84"
   },
   {
     "path": "research/mume-subrace-portrait-review.html",
-    "size_bytes": 7069549,
-    "sha256": "b9e2b633bda8f9c6df04f836b0b5b8e3a0b1986d576045d1c8ae8a00cdcf443b"
+    "size_bytes": 7128852,
+    "sha256": "1ccbfa9e708ed46db718c6fbcba54eb141ce380aec4f3e7759b38d25e65a34a4"
   },
   {
     "path": "research/mume-token-image-audit.csv",
@@ -551,8 +556,8 @@
   },
   {
     "path": "tools/build_report.py",
-    "size_bytes": 77828,
-    "sha256": "fbb9ebd3e5b9b318b9d4262da0cf2fa74420a56c8ff7480134f7b6d521b3f4fc"
+    "size_bytes": 82081,
+    "sha256": "170d81fad2f41b2e6072f70f67ab0cdd14cd082b567fd8d783c50576795ef9b1"
   },
   {
     "path": "tools/package_outputs.py",

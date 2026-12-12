@@ -4,9 +4,9 @@ from PIL import Image
 BASE_DIR=Path(__file__).resolve().parents[1]
 OUT=BASE_DIR/'research'; ROOT=BASE_DIR.parent/'Tokens'
 OUT.mkdir(parents=True,exist_ok=True)
-BASE='Create one original MUME character token as a square, tightly framed head-and-shoulders portrait, front-facing with a slight natural turn, eyes looking toward the viewer. Use the attached approved Character-Tokens-v3.0 portraits as visual style references. Render as a detailed, hand-inked, full-colour medieval fantasy comic illustration: confident near-black outer contours, finer interior ink lines, restrained hatching, sculpted shadow shapes, warm highlights, and softly blended colour within clear forms. Keep the realistic anatomy, expressive face, textured hair, worn cloth, leather and metal of the references. Use earthy browns, muted greens, russet, ochre and restrained steel tones. Make the face and silhouette clear at 32 pixels. Use the approved female Firebeard tight crop as the framing standard for every character: the face and head are large in the square, the crown is close to the top edge, the shoulders fill and crop at the lower side edges, and very little chest is visible. Keep the crown and ears readable with only a narrow transparent margin. Long beard or scalp braid ends may continue beyond the bottom crop; never shrink the face to fit their full length. Use a calm, alert, self-possessed expression appropriate to this individual. Give the subject practical travelling clothes of their people, suitable for a range of adventuring professions. Keep both shoulders comparably covered. Output a PNG with a genuine transparent alpha background, including gaps around the hair and shoulders.'
+BASE='Create one original MUME character token as a square, tightly framed head-and-shoulders portrait, with a near-frontal face or modest natural turn, using the individual head angle, shoulder posture and gaze supplied below. Use the attached approved Character-Tokens-v3.0 portraits as visual style references. Render as a detailed, hand-inked, full-colour medieval fantasy comic illustration: confident near-black outer contours, finer interior ink lines, restrained hatching, sculpted shadow shapes, warm highlights, and softly blended colour within clear forms. Keep the realistic anatomy, expressive face, textured hair, worn cloth, leather and metal of the references. Use earthy browns, muted greens, russet, ochre and restrained steel tones. Make the face and silhouette clear at 32 pixels. Use the approved female Firebeard tight crop as the framing standard for every character: the face and head are large in the square, the crown is close to the top edge, the shoulders fill and crop at the lower side edges, and very little chest is visible. Keep the crown and ears readable with only a narrow transparent margin. Long beard or scalp braid ends may continue beyond the bottom crop; never shrink the face to fit their full length. Convey the individual personality subtext through the supplied subtle expression, gaze and posture. Keep this person distinct from the other portraits while retaining the same rendering and head scale. Use a small, believable emotional beat; keep the face fully readable. Give the subject practical travelling clothes of their people, suitable for a range of adventuring professions. Keep both shoulders comparably covered. Output a PNG with a genuine transparent alpha background, including gaps around the hair and shoulders.'
 NEG='No scenery, backdrop, floor, frame, circular token rim, text, watermark, painted checkerboard, paper or canvas background. No photorealism, 3D render, anime, chibi, flat vector icon, heavy halftone dots or thick oil-paint impasto. No spell effects, glowing eyes, staff, visible weapon, shield, quiver, crown, religious emblem or class badge. No exaggerated glamour, sexualised clothing or modern costume. Do not make the male and female versions different professions.'
-EDIT='Using the attached existing token as the subject reference and the approved set as the style reference, preserve its face, age, proportions, expression, ink treatment, colours and transparent silhouette except for the changes specified below. Change only the listed identifying features or clothing. Do not redraw it into a different illustration style. Keep the output square, head and shoulders, with real transparent alpha.'
+EDIT='Using the attached existing token as the subject reference and the approved set as the style reference, preserve its facial identity, age, proportions, ink treatment and colours except for the changes specified below. Change only the listed identifying features, clothing and individual expression or posture cues. Keep the established head scale and tight crop. Do not redraw it into a different illustration style. Keep the output square, head and shoulders, with real transparent alpha.'
 S={
 'overview':('MUME playable races','https://mume.org/help/races','Official game help; fetched directly because the web reader sometimes returned only the page footer.'),
 'man':('MUME Men','https://mume.org/help/man','Official game help.'),
@@ -311,22 +311,51 @@ add('mountain','Mountain Troll','Troll','Mountain; Mountain-troll',
  slot('Adapt','Troll-M-Mountain.png','Already the right paired design and rough clothing; visible club creates a fighting pose.','Remove club and raised hand; keep the face, ochre-olive hide and rough mantle; use a steady closed-mouth expression.'),
  slot('Adapt','Troll-F-Mountain.png','Already a matching female mountain-troll design; club and snarl need toning down.','Remove club and raised hand; keep hair, facial structure, hide colour and rough mantle; use a steady closed-mouth expression.'))
 
+# Individual performance cues are proposed art direction, separate from sourced lore.
+PERSONALITY = json.loads((BASE_DIR/'prompts/character-personality.json').read_text())
+assert set(PERSONALITY['categories']) == {d['key'] for d in D}
+def individual_cues(c):
+ return f"Personality subtext: {c['subtext']} Expression: {c['expression']} Posture within the tight crop: {c['posture']} Gaze: {c['gaze']}"
+# Remove repeated mood instructions from older subject prose before adding individual cues.
+FIXED_MOODS = [
+ ('a clean-shaven, composed face', 'a clean-shaven face'),
+ ('a clean-lined, composed face', 'a clean-lined face'),
+ ('a composed clean-shaven face', 'a clean-shaven face'),
+ ('an equally composed face', 'a clean-lined face'),
+ (' and a firm alert expression', ''),
+ (' and a calm deliberate expression', ''),
+ ('a calm deliberate expression and ', ''),
+ (' and a quietly alert expression', ''),
+ (' and a watchful closed-mouth expression', ''),
+ (' and an alert closed-mouth expression', ''),
+ (' and an alert controlled expression', ''),
+ (' and a guarded neutral expression', ''),
+ (' and a controlled severe expression', ''),
+]
+for d in D:
+ d['personality_theme'] = PERSONALITY['categories'][d['key']]['theme']
+ for field in ['male','female']:
+  for old,new in FIXED_MOODS: d[field] = d[field].replace(old,new)
+
 # Prompts are fully assembled for independent use, even when a slot can be reused.
 rows=[]
 for d in D:
  for sex,label in [('M','male'),('F','female')]:
   desc=f"Subject: {d['name']}, {label}: {d['physical']}. {d['male' if sex=='M' else 'female']} Clothing: {d['clothes']}. Preserve the facial and body traits of this people in both sexes. Additional direction: {d['avoid']}"
+  c=PERSONALITY['categories'][d['key']][sex]
+  d[sex]['personality']=c
+  desc+=' Cultural background for this example: '+d['personality_theme']+' These performance cues are individual art direction, not universal racial temperament. '+individual_cues(c)
   d[sex]['prompt']=BASE+'\n\n'+desc+'\n\n'+NEG
-  if d[sex]['edit']: d[sex]['edit_prompt']=EDIT+'\n\n'+d[sex]['edit']+'\n\n'+NEG
+  if d[sex]['edit']: d[sex]['edit_prompt']=EDIT+'\n\n'+d[sex]['edit']+'\n\nFor the requested individual expression/posture, use these cues in place of the source mood: '+individual_cues(c)+'\n\n'+NEG
   else:d[sex]['edit_prompt']='No edit required.' if d[sex]['status']=='Reuse' else 'Generate using the complete subject prompt; use the candidate only as a face/style reference.'
-  rows.append(dict(category=d['name'],family=d['family'],gender=sex,recommendation=d[sex]['status'],candidate=d[sex]['file'] or '',assessment=d[sex]['note'],suggested_output=(f"Orc-{sex}-Morruhk.png" if d['key']=='morruhk' else f"{d['key']}-{sex}.png"),prompt=d[sex]['prompt'],edit_prompt=d[sex]['edit_prompt'],sources=' | '.join(S[k][1] for k in d['sources'])))
+  rows.append(dict(category=d['name'],family=d['family'],gender=sex,recommendation=d[sex]['status'],candidate=d[sex]['file'] or '',assessment=d[sex]['note'],personality_subtext=c['subtext'],expression=c['expression'],posture=c['posture'],gaze=c['gaze'],suggested_output=(f"Orc-{sex}-Morruhk.png" if d['key']=='morruhk' else f"{d['key']}-{sex}.png"),prompt=d[sex]['prompt'],edit_prompt=d[sex]['edit_prompt'],sources=' | '.join(S[k][1] for k in d['sources'])))
 (BASE_DIR/'prompts/mume-subrace-prompts.csv').write_text('',encoding='utf-8')
 with (BASE_DIR/'prompts/mume-subrace-prompts.csv').open('w',newline='',encoding='utf-8-sig') as f:
  w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n");w.writeheader();w.writerows(rows)
 audit=json.loads((OUT/'image-audit.json').read_text())
 with OUT.joinpath('mume-token-image-audit.csv').open('w',newline='',encoding='utf-8-sig') as f:
  w=csv.DictWriter(f,fieldnames=list(audit[0]),lineterminator="\n");w.writeheader();w.writerows(audit)
-(BASE_DIR/'prompts/mume-subrace-plan.json').write_text(json.dumps(dict(date='2026-12-12',repo='Sunnyl75/Character-Tokens-v3.0',commit='ff1351e0434fff54dcfd47a67f55e25202fb5660',master_prompt=BASE,negative_prompt=NEG,edit_template=EDIT,categories=D,sources=S),ensure_ascii=False,indent=2))
+(BASE_DIR/'prompts/mume-subrace-plan.json').write_text(json.dumps(dict(date='2026-12-12',repo='Sunnyl75/Character-Tokens-v3.0',commit='ff1351e0434fff54dcfd47a67f55e25202fb5660',prompt_revision='individual-personality-1',personality_policy=PERSONALITY['variation_policy'],master_prompt=BASE,negative_prompt=NEG,edit_template=EDIT,categories=D,sources=S),ensure_ascii=False,indent=2))
 print('Categories',len(D),'slots',len(rows),'recommendations',collections.Counter(r['recommendation'] for r in rows))
 COUNTS=collections.Counter(r['recommendation'] for r in rows)
 INTRO='''# MMapper subrace portrait plan
@@ -377,6 +406,12 @@ This is a new reconstruction of the observed style, not a recovered verbatim his
 
 '''
 STYLE_NOTES='''
+
+### Individual personality and subtle variation
+
+Each of the 42 player portrait prompts includes an individual personality subtext, expression, head/shoulder posture and gaze. The cultural theme draws on the category dossier; the performed emotional beat is proposed illustration direction, not a rule about every member. Male and female subjects have independent cues with comparable agency. Use small believable differences in brow, eyelids, mouth, chin angle and shoulder balance while retaining the approved head scale, crop and rendering.
+
+The data lives in `prompts/character-personality.json`; the CSV exposes each cue in its own column. Existing reuses and the approved Firebeard are not queued for regeneration solely to match a new cue. Companion mobs retain their separate full-body standard.
 
 ### Subject and clothing policy
 
@@ -437,7 +472,7 @@ md+='\n## Research dossiers and complete prompts\n\nEach dossier separates verif
 for d in D:
  md+=f"\n### {d['name']}\n\nFamily: {d['family']}. Names and aliases: {d['aliases']}.\n\n**MUME evidence:** {d['mume']}\n\n**Literary context:** {d['lore']}\n\n**Proposed art direction:** {d['design']}\n\n**Avoid / qualifications:** {d['avoid']}\n\n"
  for sex,label in [('M','Male'),('F','Female')]:
-  s=d[sex];md+=f"**{label} — {s['status']}**"+(f"; candidate `{s['file']}`" if s['file'] else '')+f". {s['note']}\n\n<details><summary>{label} full generation prompt</summary>\n\n{s['prompt']}\n\n</details>\n\n"
+  s=d[sex];md+=f"**{label} — {s['status']}**"+(f"; candidate `{s['file']}`" if s['file'] else '')+f". {s['note']}\n\n**Individual personality (art direction):** {individual_cues(s['personality'])}\n\n<details><summary>{label} full generation prompt</summary>\n\n{s['prompt']}\n\n</details>\n\n"
   if s['status']=='Adapt':md+=f"Focused edit prompt:\n\n{s['edit_prompt']}\n\n"
  md+='Sources: '+ '; '.join(f'[{S[k][0]}]({S[k][1]})' for k in d['sources'])+'.\n'
 md+='\n## Sources and reading notes\n\n'
@@ -475,13 +510,13 @@ for d in D:
   s=d[sex];h+=f'<td><span class="tag {s["status"]}">{s["status"]}</span><small>{e(s["file"] or "No clean candidate")}</small></td>'
  h+='</tr>'
 h+='</table></div><p><strong>First production pass:</strong> Eriadorian M/F, Dúnadan M/F, Half-elven M/F, Broadbeam M/F, Longbeard F and Stoor F. These ten fill the clearest gaps. Required corrections also include dark hair for both Noldor, canonical Morruhk output filenames, and elaborate beautifully maintained beards for all female dwarves.</p><p><strong>Bear forms:</strong> keep Bear-M.png and Bear-F.png. The female ear hoop is an optional invented identifier. Their brown fur matches the repo; Beorn himself is a black bear in Tolkien. Bear forms do not replace human-form Beorning portraits.</p></section>'
-h+='<section id="dossiers"><h2>Research dossiers and copy-ready prompts</h2><p>The descriptions define an example adventurer. They do not impose a uniform on every member. Every subject is adult; female and male clothes have comparable protection and coverage.</p><input id="filter" type="search" placeholder="Filter categories, filenames or traits…" aria-label="Filter research dossiers">'
+h+='<section id="dossiers"><h2>Research dossiers and copy-ready prompts</h2><p>The descriptions define an example adventurer. They do not impose a uniform on every member. Every subject is adult; female and male clothes have comparable protection and coverage. Each has an individual emotional beat and small variations in expression, gaze and shoulder posture; these cues are art direction, not universal racial temperament.</p><input id="filter" type="search" placeholder="Filter categories, filenames or traits…" aria-label="Filter research dossiers">'
 for d in D:
  h+=f'<article class="dossier" id="{d["key"]}"><p class="muted">{e(d["family"])} · {e(d["aliases"])}</p><h3>{e(d["name"])}</h3>'
  for label,k in [('MUME evidence.','mume'),('Literary context.','lore'),('Proposed art direction.','design'),('Avoid / qualifications.','avoid')]:h+=paragraph(label,d[k])
  h+='<div class="pair">'
  for sex,label in [('M','Male'),('F','Female')]:
-  s=d[sex];h+=f'<div><h4>{label} <span class="tag {s["status"]}">{s["status"]}</span></h4><div class="candidate">'+pic(s['file'])+'<div>'+(f'<code>{e(s["file"])}</code>' if s['file'] else '')+f'<p>{e(s["note"])}</p></div></div><details><summary>{label}: complete generation prompt</summary><div class="prompt">{e(s["prompt"])}</div></details>'
+  s=d[sex];h+=f'<div><h4>{label} <span class="tag {s["status"]}">{s["status"]}</span></h4><div class="candidate">'+pic(s['file'])+'<div>'+(f'<code>{e(s["file"])}</code>' if s['file'] else '')+f'<p>{e(s["note"])}</p></div></div><p><strong>Individual personality (art direction).</strong> {e(individual_cues(s["personality"]))}</p><details><summary>{label}: complete generation prompt</summary><div class="prompt">{e(s["prompt"])}</div></details>'
   if s['status']=='Adapt':h+=f'<details><summary>{label}: focused edit prompt</summary><div class="prompt">{e(s["edit_prompt"])}</div></details>'
   h+='</div>'
  h+='</div>'+refs(d)+'</article>'
@@ -501,3 +536,12 @@ for r in rows:
  assert BASE in r['prompt'] and NEG in r['prompt']
 assert all(x['width']==256 and x['height']==256 and x['alpha_min']==0 for x in audit)
 print('Validated',[(p.name,p.stat().st_size) for p in OUT.iterdir()])
+
+(BASE_DIR/'prompts/STYLE-PROMPT.md').write_text(
+ '# Shared player-character avatar prompts\n\n'
+ 'Read [AVATAR-STANDARD.md](../AVATAR-STANDARD.md) first. Use the approved Firebeard image for tight head scale and crop. Companion mobs follow their separate full-body standard.\n\n'
+ '## Master generation prompt\n\n'+BASE+'\n\n'
+ '## Individual personality\n\n'
+ 'Append the category and individual cues from [character-personality.json](character-personality.json), then the exclusions. Every male/female slot has its own subtext, expression, posture and gaze. Cultural context comes from the dossier; individual moods are proposed art direction. Use subtle differences within the same tight crop. These cues do not require regenerating existing or approved images. The assembled CSV includes all cues.\n\n'
+ '## Exclusions\n\n'+NEG+'\n\n'
+ '## Focused edit template\n\n'+EDIT+'\n', encoding='utf-8')

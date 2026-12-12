@@ -23,6 +23,12 @@ Detailed full-colour medieval fantasy comic illustration, matching the existing 
 
 Use approved existing images as style references and the approved Firebeard image as the crop reference. A written prompt alone is not a guarantee of identical rendering across models.
 
+## Personality, expression and posture
+
+Give every player portrait an individual emotional beat, informed by its people’s background and the category’s art direction. Use the slot-specific subtext, expression, head/shoulder posture and gaze in [character-personality.json](prompts/character-personality.json). Male and female versions share cultural context but have independent personalities with comparable agency. These are examples of individuals, not fixed temperaments shared by an entire race.
+
+Vary small smiles, thoughtful brows, relaxed or intent eyes, chin angle and shoulder balance. Keep each face readable and the approved tight crop, head scale and rendering consistent. Existing and approved images do not need regeneration solely to match a new cue.
+
 ## Clothing and sex
 
 Portray typical adult adventurers in practical travelling clothes of their people. Clothing should work across professions. Avoid weapons, quivers, spell effects, staffs, religious badges and costumes that force a class. Give male and female versions comparable clothing coverage, protection and confidence.

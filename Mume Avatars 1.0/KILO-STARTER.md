@@ -56,6 +56,10 @@ The workflow should:
 6. Check that exports are square RGBA PNGs with actual transparent pixels. Alpha presence alone is insufficient: create review previews over light and dark backgrounds, and inspect small-token readability. Preserve source alpha during deterministic processing.
 7. Make 256 × 256 delivery copies while preserving native-resolution masters. Use explicit crop coordinates or reviewed presets; do not crop blindly to the full-body alpha bounding box. Record crop settings and never silently cut off essential facial features.
 
+## Individual character variation
+
+Use the current assembled subrace prompts and `prompts/character-personality.json`. Carry each slot’s personality subtext, expression, posture and gaze into the job; do not impose a shared calm/alert expression or fixed front-facing pose on the batch. Keep head scale and the approved tight crop consistent. Male/female counterparts have independent cues with comparable agency. These cues are art direction, not universal racial temperament. Do not queue existing reuses or the approved Firebeard solely to change their expression. Mob images retain the separate full-body standard.
+
 ## Prepare a three-image pilot
 
 Choose one new human/Half-elven portrait, one new female dwarf requiring elaborate beard work, and one existing-image edit. Use the approved Firebeard and relevant original portraits as references. Save the proposed pilot jobs and complete prompts before making requests.
