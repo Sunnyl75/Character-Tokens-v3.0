@@ -12,8 +12,9 @@ Naming for characters is [race]-[gender - M or F]-[Class/descriptor] -[anything 
 
 So - Hobbit-M-Warrior-Weathered-1.png
 
-Mounts are Mount-[species]-[descriptor]- [number].
-So Mount-Horse-Rohir-1.png.
+Mounts are `Mount-[Species]-[Variety]`, with an optional number for multiple images of the same variety.
+Use the actual MUME mount descriptor first (for example `Mount-Pony-Dales.png` or `Mount-Horse-Trained.png`). Where the name has no descriptor beyond the species, use the visible coat colour or pattern (for example `Mount-Horse-Bay.png`). Do not use `Generic`.
+See [the mount naming rules](Mume%20Avatars%201.0/MOUNT-NAMING.md) for the confirmed convention and filename migration.
 
 Charmies/familiars/mobs are Mob-[species]-[descriptor]-number]
 

@@ -913,7 +913,7 @@
     "sha256": "f1300e913b1e80bb496f29a839117971de775b4dc8d376694c13634c3934aa41"
   },
   {
-    "file": "Mount-Black-Steed.png",
+    "file": "Mount-Steed-Black.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -924,7 +924,7 @@
     "sha256": "6a24eaf44d550e0321cadcdfdd364c4b589623e99c320d8403c5326bc1d5daa3"
   },
   {
-    "file": "Mount-Horse-1.png",
+    "file": "Mount-Horse-Pinto.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -935,7 +935,7 @@
     "sha256": "76bf5e1a00d7cd0f3fa38e7fce8e6f34c239618e8344f53cd09202687a6ba4ac"
   },
   {
-    "file": "Mount-Horse-2.png",
+    "file": "Mount-Horse-Cream.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -946,7 +946,7 @@
     "sha256": "999b0728aca251c8a0fd9614011e044fa239b851c01db56412559330619ee70c"
   },
   {
-    "file": "Mount-Horse-3.png",
+    "file": "Mount-Horse-Bay.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -979,7 +979,7 @@
     "sha256": "a714e171d864d9a39e0b9c20d6c08832cf8468fbdecf444761c97e8835e74571"
   },
   {
-    "file": "Mount-Horse-Rohir.png",
+    "file": "Mount-Horse-Rohirrim.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -990,7 +990,7 @@
     "sha256": "bc55e30e86bf4071311d8bd7f88934f6f7eb0ec60436771040456ce501fcb2fb"
   },
   {
-    "file": "Mount-Mule.png",
+    "file": "Mount-Mule-Mountain.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -1001,7 +1001,7 @@
     "sha256": "d7ad7ac52fdeab8db18423b1635b4c428276999345a9afcd82b637813978a017"
   },
   {
-    "file": "Mount-Pony-Dale.png",
+    "file": "Mount-Pony-Dales.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -1012,7 +1012,7 @@
     "sha256": "62b34b74ccfd5a783c6d2e2fa2e988e603355a0968f2d5a889eeb9300ad42c99"
   },
   {
-    "file": "Mount-Pony.png",
+    "file": "Mount-Pony-Bay.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -1023,7 +1023,7 @@
     "sha256": "580f759ba1b83e5cb22ae43753b9358e6460bd77cf75b733039597867236734d"
   },
   {
-    "file": "Mount-Trained-Horse.png",
+    "file": "Mount-Horse-Trained.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",
@@ -1056,7 +1056,7 @@
     "sha256": "e14b86202545622cf970c168088df49d561a8761c8b1a6d4b01409be507adb2e"
   },
   {
-    "file": "Mount-Warg.png",
+    "file": "Mount-Warg-Brown.png",
     "width": 256,
     "height": 256,
     "mode": "RGBA",

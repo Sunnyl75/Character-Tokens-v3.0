@@ -4,6 +4,10 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 
 **Start with [AVATAR-STANDARD.md](AVATAR-STANDARD.md).** It records the approved tight crop and the requirements for all future character portraits.
 
+## Mount naming and additional options
+
+[Mount naming](MOUNT-NAMING.md) records the confirmed Mount-Species-Variety rule: game descriptor first, visible coat colour/pattern only when no descriptor exists, and no Generic labels. Dales and the other listed filenames are corrected without changing image pixels. [Additional mount artwork options](research/mount-artwork-options.csv) are recorded for future work.
+
 ## Candidates ready for review
 
 [For Review](For%20Review/README.md) contains 34 race-gender-subrace named candidates, with source/edit notes and the approved bearded Firebeard as the primary female Firebeard. The older beardless source is retained under Alternatives.

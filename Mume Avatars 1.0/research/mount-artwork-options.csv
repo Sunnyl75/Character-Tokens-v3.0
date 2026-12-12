@@ -1,0 +1,6 @@
+﻿name,scope,proposed_file,existing_candidate,brief
+Donkey,Ground mount,Mount-Donkey-Grey.png,,New donkey option. Grey is the intended coat choice because the documented name has no further descriptor.
+Warhorse,Ground mount,Mount-Horse-Warhorse.png,Tokens/Mount-Horse-Trained.png,Additional warhorse option; existing armoured trained-horse artwork is a possible starting reference.
+Great Eagle,Flying transport,Mount-Eagle-Great.png,Tokens/Mob-Eagle.png,Dedicated Great Eagle option in addition to the existing eagle placeholder.
+Fell beast,Flying transport,Mount-Beast-Fell.png,,New fell-beast transport creature. Fell is the actual descriptor; this is not an ordinary ground mount.
+Dreadful warg,Combat companion; riding unconfirmed,Mob-Warg-Dreadful.png,Tokens/Mount-Warg-Brown.png; Tokens/Mob-Warg-Ferocious.png,Optional distinct companion image. Do not treat as a confirmed ordinary mount without further game evidence.

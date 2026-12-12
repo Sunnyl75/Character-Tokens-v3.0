@@ -1,0 +1,11 @@
+﻿old_file,new_file,reason,sha256
+Tokens/Mount-Pony-Dale.png,Tokens/Mount-Pony-Dales.png,Corrected Dales spelling confirmed by the owner.,62b34b74ccfd5a783c6d2e2fa2e988e603355a0968f2d5a889eeb9300ad42c99
+Tokens/Mount-Trained-Horse.png,Tokens/Mount-Horse-Trained.png,"Species Horse, actual mount descriptor Trained.",fc0da16465e7c6df7b75c105b7c9dbce7e95be93593cb12ee82a17ba1e377ae6
+Tokens/Mount-Black-Steed.png,Tokens/Mount-Steed-Black.png,Actual game words black steed: Steed is the filename species noun; Black is its game descriptor.,6a24eaf44d550e0321cadcdfdd364c4b589623e99c320d8403c5326bc1d5daa3
+Tokens/Mount-Horse-Rohir.png,Tokens/Mount-Horse-Rohirrim.png,Full game descriptor Rohirrim.,bc55e30e86bf4071311d8bd7f88934f6f7eb0ec60436771040456ce501fcb2fb
+Tokens/Mount-Mule.png,Tokens/Mount-Mule-Mountain.png,Mountain mule is the documented mount type; retained the existing mule artwork.,d7ad7ac52fdeab8db18423b1635b4c428276999345a9afcd82b637813978a017
+Tokens/Mount-Pony.png,Tokens/Mount-Pony-Bay.png,No game descriptor on the source filename; visible bay coat used as the variety.,580f759ba1b83e5cb22ae43753b9358e6460bd77cf75b733039597867236734d
+Tokens/Mount-Warg.png,Tokens/Mount-Warg-Brown.png,No game descriptor on the source filename; visible brown fur used as the variety.,d5f96c98b24f74107751a6d9dda4d9ec3a021e52e9e77e4acbdf66794ff5c098
+Tokens/Mount-Horse-1.png,Tokens/Mount-Horse-Pinto.png,Unlabelled horse variant; visible brown-and-white pinto pattern.,76bf5e1a00d7cd0f3fa38e7fce8e6f34c239618e8344f53cd09202687a6ba4ac
+Tokens/Mount-Horse-2.png,Tokens/Mount-Horse-Cream.png,Unlabelled horse variant; visible cream coat. No breed asserted.,999b0728aca251c8a0fd9614011e044fa239b851c01db56412559330619ee70c
+Tokens/Mount-Horse-3.png,Tokens/Mount-Horse-Bay.png,Unlabelled horse variant; visible bay coat.,6c3b80ce3aa938777aba93ef92a7eb8f64acbdbfb46921b1cddb28f9f3456a56

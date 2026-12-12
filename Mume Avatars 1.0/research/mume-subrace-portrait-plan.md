@@ -2,6 +2,8 @@
 
 Reviewed 12 December 2026. Repository: [Sunnyl75/Character-Tokens-v3.0](https://github.com/Sunnyl75/Character-Tokens-v3.0), `main` at `ff1351e0434fff54dcfd47a67f55e25202fb5660`. No source image, filename or repository setting has been changed. The companion avatar folder contains the generated female Firebeard and approved crop; this report covers the research and full prompt plan.
 
+Mount filenames in the current inventory have subsequently been normalised under [MOUNT-NAMING.md](../MOUNT-NAMING.md). The baseline image content is unchanged; the old-to-new filename table preserves provenance.
+
 ## Result and scope
 
 The complete working coverage is **21 character portrait categories × two sexes = 42 defaults**, plus **two separate bear-form portraits** already present. This is a coverage catalogue, not a claim that the game has 21 top-level races. It combines actual subraces with stand-alone playable identities that also need a default. In particular, Black Númenóreans and Zaugurz may be handled separately by game/client race fields, Half-elves have no separately enumerated playable subrace here, and bears are transformed Beornings.

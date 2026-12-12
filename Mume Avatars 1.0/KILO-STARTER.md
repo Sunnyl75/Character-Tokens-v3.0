@@ -15,6 +15,7 @@ Work on my Intel MacBook Pro. Conserve credits, preserve the original artwork, a
 2. Read these files under `Mume Avatars 1.0/`:
    - `AVATAR-STANDARD.md` — the authoritative visual and crop requirements.
    - `README.md`.
+   - `MOUNT-NAMING.md` when processing mounts: game descriptor first, coat colour/pattern only when none exists, never Generic.
    - `For Review/README.md` and `For Review/review-candidates.csv`.
    - `prompts/STYLE-PROMPT.md`.
    - `prompts/mume-subrace-prompts.csv` and `prompts/mume-subrace-plan.json`.

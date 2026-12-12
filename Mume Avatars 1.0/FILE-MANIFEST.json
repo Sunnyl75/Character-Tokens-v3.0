@@ -196,13 +196,18 @@
   },
   {
     "path": "KILO-STARTER.md",
-    "size_bytes": 8770,
-    "sha256": "a31b1766f3bb6c1a4bd020b90bcc786374b364b720486337a9901ed80fefe06e"
+    "size_bytes": 8898,
+    "sha256": "066bb579a839817a9a1e5866790080a53397b6744b9cc386a6c4542f827d91b7"
+  },
+  {
+    "path": "MOUNT-NAMING.md",
+    "size_bytes": 3017,
+    "sha256": "05055be257312e8514d0a19f6b68e8e040d9f41272a29c980936048573c3dc54"
   },
   {
     "path": "README.md",
-    "size_bytes": 3471,
-    "sha256": "734b4f5df3bd7c71c6118eed7b4fade66d4783a893db02bb76c84a8268c0ee81"
+    "size_bytes": 3883,
+    "sha256": "8b7d1f8019a8de33ba37e8ab82b8a07e22b146af562d3babc0357233be179f07"
   },
   {
     "path": "images/Dwarf-F-Firebeard-initial.png",
@@ -241,8 +246,8 @@
   },
   {
     "path": "research/MOUNT-REVIEW.md",
-    "size_bytes": 10382,
-    "sha256": "ec4199d50fe5ca82953c929ef97159595954a3756d28f00fbb1efd28d76075b0"
+    "size_bytes": 10416,
+    "sha256": "751bb213f7a2b3256b25ae2c396e8d952c6b2f806b88e31b8bc59516b7bf37b1"
   },
   {
     "path": "research/contact-sheets/other-sheet.jpg",
@@ -271,38 +276,48 @@
   },
   {
     "path": "research/image-audit.json",
-    "size_bytes": 37201,
-    "sha256": "d42fd1c48ce00fbf8f2e43f33fd69e49699b6679d0d8eb179cae6a7eb16b5cb8"
+    "size_bytes": 37234,
+    "sha256": "882ecda5bfaf1fa09ffba750ca08698b4727320363ed5d8e4e7ab0fd60e2f1d4"
+  },
+  {
+    "path": "research/mount-artwork-options.csv",
+    "size_bytes": 926,
+    "sha256": "b2d06a727cd658f9d1f34e04862e5e6bc3287361a07c8c038e9a5b8957386795"
   },
   {
     "path": "research/mount-contact-sheet.jpg",
-    "size_bytes": 175233,
-    "sha256": "ca69a180fbf35a5289f0f5bb903980b598c03ee13aa0af289f528119cea3a486"
+    "size_bytes": 177156,
+    "sha256": "87145620cbf47d2d16df856ca0b35a2ad898b47cf1abc89ac85eb5cf246e8753"
   },
   {
     "path": "research/mount-coverage.csv",
-    "size_bytes": 5095,
-    "sha256": "b3233311e31b94cd5f52ada4f1d51c6cd596f067ff981403d72fdf33c7ca7916"
+    "size_bytes": 4920,
+    "sha256": "406e9cc9a127cc50b66d7174c7500f31c421c039d7cb62e8455d5cd1e2c1e66b"
+  },
+  {
+    "path": "research/mount-filename-migration.csv",
+    "size_bytes": 1876,
+    "sha256": "634558aa8f33b37dae76b4a2a9d1e99c7aa163148eca926ad262f7550885838a"
   },
   {
     "path": "research/mume-subrace-portrait-plan.md",
-    "size_bytes": 188364,
-    "sha256": "1262a1b65ad253d6cfcc6cbeecc9774b086390053fc04c240422eaa2b18d58f5"
+    "size_bytes": 188578,
+    "sha256": "3a3a184e3ca3364f93f2476913e365e2fd3461fb88ec222e17ae029f1498bb26"
   },
   {
     "path": "research/mume-subrace-portrait-review.html",
-    "size_bytes": 7069286,
-    "sha256": "5c08c2bb78a1c4bd4949bca5f40747d1b0bb521a8cda6301b5528c9cd8a7b756"
+    "size_bytes": 7069549,
+    "sha256": "b9e2b633bda8f9c6df04f836b0b5b8e3a0b1986d576045d1c8ae8a00cdcf443b"
   },
   {
     "path": "research/mume-token-image-audit.csv",
-    "size_bytes": 15912,
-    "sha256": "6a574b7d6030882b1fee5a4f3ad8015a44b4be405d7b2bf90cac6def2c989d93"
+    "size_bytes": 15945,
+    "sha256": "4a645c81a6ffa79f83c7f8e37e3af298038f349dce8766b797df7c609703e89a"
   },
   {
     "path": "tools/build_report.py",
-    "size_bytes": 77417,
-    "sha256": "2bae18b029f0ce0f166551d1441efc34d8fa2d2c0aa09b1b4424e9e4acc0a7f6"
+    "size_bytes": 77828,
+    "sha256": "fbb9ebd3e5b9b318b9d4262da0cf2fa74420a56c8ff7480134f7b6d521b3f4fc"
   },
   {
     "path": "tools/package_outputs.py",
