@@ -195,6 +195,11 @@
     "sha256": "83d1de5459fbe789ff86636993e784e7d91baefe93bc1fc82ebe23fe3a5b117e"
   },
   {
+    "path": "KILO-STARTER.md",
+    "size_bytes": 8770,
+    "sha256": "a31b1766f3bb6c1a4bd020b90bcc786374b364b720486337a9901ed80fefe06e"
+  },
+  {
     "path": "README.md",
     "size_bytes": 3471,
     "sha256": "734b4f5df3bd7c71c6118eed7b4fade66d4783a893db02bb76c84a8268c0ee81"
