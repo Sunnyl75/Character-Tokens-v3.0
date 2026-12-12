@@ -240,6 +240,11 @@
     "sha256": "f1a4cf88b8b39efd7b2602a304c75b8377e58d54d30ea7a07d38a68a23c36e41"
   },
   {
+    "path": "research/MOUNT-REVIEW.md",
+    "size_bytes": 10382,
+    "sha256": "ec4199d50fe5ca82953c929ef97159595954a3756d28f00fbb1efd28d76075b0"
+  },
+  {
     "path": "research/contact-sheets/other-sheet.jpg",
     "size_bytes": 253290,
     "sha256": "2445f71cbba398daa7e38477155407cbf0ed83baf9885259d6d140117bd280be"
@@ -268,6 +273,16 @@
     "path": "research/image-audit.json",
     "size_bytes": 37201,
     "sha256": "d42fd1c48ce00fbf8f2e43f33fd69e49699b6679d0d8eb179cae6a7eb16b5cb8"
+  },
+  {
+    "path": "research/mount-contact-sheet.jpg",
+    "size_bytes": 175233,
+    "sha256": "ca69a180fbf35a5289f0f5bb903980b598c03ee13aa0af289f528119cea3a486"
+  },
+  {
+    "path": "research/mount-coverage.csv",
+    "size_bytes": 5095,
+    "sha256": "b3233311e31b94cd5f52ada4f1d51c6cd596f067ff981403d72fdf33c7ca7916"
   },
   {
     "path": "research/mume-subrace-portrait-plan.md",
