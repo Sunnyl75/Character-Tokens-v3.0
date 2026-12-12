@@ -1,0 +1,44 @@
+# Mume Avatars 1.0
+
+Research, prompts and image outputs from the MMapper subrace-avatar conversation of 12 December 2026.
+
+**Start with [AVATAR-STANDARD.md](AVATAR-STANDARD.md).** It records the approved tight crop and the requirements for all future character portraits.
+
+## Approved image
+
+![Approved female Firebeard — tight crop](images/Dwarf-F-Firebeard.png)
+
+[Initial wider version](images/Dwarf-F-Firebeard-initial.png) is kept as an earlier variant. Both are original 1254 × 1254 RGBA outputs with verified alpha transparency.
+
+## Contents
+
+| Path | Contents |
+|---|---|
+| `AVATAR-STANDARD.md` | Approved crop, style, clothing and confirmed corrections |
+| `prompts/STYLE-PROMPT.md` | Current master prompt, exclusions and edit template |
+| `prompts/FIREBEARD-GENERATION-LOG.md` | Exact generation and crop-edit instructions for the two images |
+| `prompts/mume-subrace-prompts.csv` | 42 copy-ready male/female prompts, candidates and actions |
+| `prompts/mume-subrace-plan.json` | Structured research, prompts, source URLs and reuse decisions |
+| `research/mume-subrace-portrait-plan.md` | Full research and per-category prompt notes |
+| `research/mume-subrace-portrait-review.html` | Self-contained visual report with all 125 original image previews; download and open in a browser |
+| `research/mume-token-image-audit.csv` | Dimensions, alpha statistics and hashes for 125 original PNGs |
+| `research/contact-sheets/` | Five review contact sheets of the existing images |
+| `images/manifest.json` | Generated image provenance, dimensions, alpha checks and hashes |
+| `tools/build_report.py` | Rebuilds the research files from the recorded category data |
+| `tools/package_outputs.py` | Validates and rebuilds the accompanying ZIP archive |
+| `FILE-MANIFEST.json` | SHA-256 and size of each unpacked package file |
+| `mume-token-research-and-prompts.zip` | Complete package archive, excluding itself |
+
+## Status
+
+The approved female Firebeard is the first generated character in this set. The other category prompts are preparation for later image generation. Current workload: **9 direct reuses, 23 adaptations, 10 new portraits** across 42 slots, plus two existing bear-form reuses.
+
+Noldor dark-hair edits and corrections to the existing Morruhk filenames are recorded requirements, not completed changes to the legacy `Tokens/` assets. No old token is replaced by adding this folder.
+
+Source URLs and reading notes are retained in the research report rather than republishing complete external help pages.
+
+The report and all 42 prompts have been updated to use the approved tighter crop. MUME-specific facts, supplementary Tolkien references and proposed art direction are kept distinct in the dossiers.
+
+## Rebuild
+
+From this folder, run `python3 tools/build_report.py` (requires Pillow), then `python3 tools/package_outputs.py`. The first script reads the original repository tokens from `../Tokens/`, regenerates the research tables and report, and keeps the archived original image audit as input. The second validates all 42 prompts and both images, writes the file manifest, and rebuilds the ZIP.

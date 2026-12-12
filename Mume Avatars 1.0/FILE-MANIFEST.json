@@ -1,0 +1,102 @@
+[
+  {
+    "path": "AVATAR-STANDARD.md",
+    "size_bytes": 4038,
+    "sha256": "9a283d7e3435f155f8947e6580f1106909e79cabda93c9e5602fcf09ae586e5b"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 3122,
+    "sha256": "51335361de7629e9360f8782667907cfd0496096d127b2cedcc7ca2895c97044"
+  },
+  {
+    "path": "images/Dwarf-F-Firebeard-initial.png",
+    "size_bytes": 2329226,
+    "sha256": "e07d83f8a1ce03df4b3f7f2854359e1a9987e9c909deb2dd14dd043d0eddfeb2"
+  },
+  {
+    "path": "images/Dwarf-F-Firebeard.png",
+    "size_bytes": 2772244,
+    "sha256": "bc5313ac6508c28cace2fd363fda79b27d069553647d24f5a7ff7ed7d9337499"
+  },
+  {
+    "path": "images/manifest.json",
+    "size_bytes": 803,
+    "sha256": "0d2ecd0667d371e71f8089915f534aa50d921df5f9a537d02402d9e16d10f87a"
+  },
+  {
+    "path": "prompts/FIREBEARD-GENERATION-LOG.md",
+    "size_bytes": 5391,
+    "sha256": "9ad4b327d3d83e95396326ef8120f769ff77a8bb05f03309d627c3e9989ad9ae"
+  },
+  {
+    "path": "prompts/STYLE-PROMPT.md",
+    "size_bytes": 2771,
+    "sha256": "13e15e9929abd18aafc557e026255d35dcfc95443526fab627bcc3f439804a35"
+  },
+  {
+    "path": "prompts/mume-subrace-plan.json",
+    "size_bytes": 195370,
+    "sha256": "51f1073a62de17e69a9b0f2fdf725522be2e4582efb513e514931be9474ec69f"
+  },
+  {
+    "path": "prompts/mume-subrace-prompts.csv",
+    "size_bytes": 150409,
+    "sha256": "f1a4cf88b8b39efd7b2602a304c75b8377e58d54d30ea7a07d38a68a23c36e41"
+  },
+  {
+    "path": "research/contact-sheets/other-sheet.jpg",
+    "size_bytes": 253290,
+    "sha256": "2445f71cbba398daa7e38477155407cbf0ed83baf9885259d6d140117bd280be"
+  },
+  {
+    "path": "research/contact-sheets/portrait-sheet-1.jpg",
+    "size_bytes": 236280,
+    "sha256": "413a13c7f82675da7956b6fd596fdf5e44fa3b5fb81823e28e55e640d63e6356"
+  },
+  {
+    "path": "research/contact-sheets/portrait-sheet-2.jpg",
+    "size_bytes": 247680,
+    "sha256": "bf306cb1f30d0e4205dbc232a9e65c31101340428217e57296d5f4ca50da5eef"
+  },
+  {
+    "path": "research/contact-sheets/portrait-sheet-3.jpg",
+    "size_bytes": 237126,
+    "sha256": "591b9dbb379228fd455f646522139f90d05d9f14172c77da3fe71074e8c99325"
+  },
+  {
+    "path": "research/contact-sheets/portrait-sheet-4.jpg",
+    "size_bytes": 110935,
+    "sha256": "808875399a40b0bdd2d836257a866a109b57b1790134f53129bb6e2870ff9167"
+  },
+  {
+    "path": "research/image-audit.json",
+    "size_bytes": 37201,
+    "sha256": "d42fd1c48ce00fbf8f2e43f33fd69e49699b6679d0d8eb179cae6a7eb16b5cb8"
+  },
+  {
+    "path": "research/mume-subrace-portrait-plan.md",
+    "size_bytes": 188364,
+    "sha256": "1262a1b65ad253d6cfcc6cbeecc9774b086390053fc04c240422eaa2b18d58f5"
+  },
+  {
+    "path": "research/mume-subrace-portrait-review.html",
+    "size_bytes": 7069286,
+    "sha256": "5c08c2bb78a1c4bd4949bca5f40747d1b0bb521a8cda6301b5528c9cd8a7b756"
+  },
+  {
+    "path": "research/mume-token-image-audit.csv",
+    "size_bytes": 15912,
+    "sha256": "6a574b7d6030882b1fee5a4f3ad8015a44b4be405d7b2bf90cac6def2c989d93"
+  },
+  {
+    "path": "tools/build_report.py",
+    "size_bytes": 77417,
+    "sha256": "2bae18b029f0ce0f166551d1441efc34d8fa2d2c0aa09b1b4424e9e4acc0a7f6"
+  },
+  {
+    "path": "tools/package_outputs.py",
+    "size_bytes": 3207,
+    "sha256": "8a27db1b6c70c2b8bd10952c98c3e5182ac3f304a93bdf3a8bb2a3c5f06e0cb8"
+  }
+]

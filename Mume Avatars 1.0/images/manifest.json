@@ -1,0 +1,22 @@
+[
+  {
+    "file": "images/Dwarf-F-Firebeard-initial.png",
+    "original_generation_filename": "exec-d9b4b6ee-a883-4104-a53b-f6ec022f012f.png",
+    "status": "Initial wider crop; superseded as the framing standard.",
+    "width": 1254,
+    "height": 1254,
+    "mode": "RGBA",
+    "fully_transparent_pixels": 605863,
+    "sha256": "e07d83f8a1ce03df4b3f7f2854359e1a9987e9c909deb2dd14dd043d0eddfeb2"
+  },
+  {
+    "file": "images/Dwarf-F-Firebeard.png",
+    "original_generation_filename": "exec-ed7957c6-f53d-47f2-bfb7-46e1d9948de0.png",
+    "status": "Approved tight crop; standard for ALL future character portraits.",
+    "width": 1254,
+    "height": 1254,
+    "mode": "RGBA",
+    "fully_transparent_pixels": 427573,
+    "sha256": "bc5313ac6508c28cace2fd363fda79b27d069553647d24f5a7ff7ed7d9337499"
+  }
+]
