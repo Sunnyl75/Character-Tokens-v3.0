@@ -1,58 +1,58 @@
-candidate,role,evidence,priority,art_action,existing_candidates,proposed_filename,qualification,runtime_name_verified
-mother eagle,charmie,L1;L2;L4;L5,first,review/adapt,Tokens/Mob-Eagle.png,Mob-Eagle-Mother.png,Existing white-headed eagle needs visual review; not the Great Eagle transport.,no
-lithe orc,charmie,L2;L3,covered,reuse,Tokens/Mob-Orc-Lithe.png,Mob-Orc-Lithe.png,,no
-great wild boar,charmie,L1,first,new,,Mob-Boar-Great-Wild.png,Bashpig is a nickname; a bull is not a boar.,no
-wolf pack leader,charmie,L1,first,adapt,Tokens/Mob-Wolf-Black.png,Mob-Wolf-Pack-Leader.png,Black-and-silver wolf in this log; do not equate every pack leader with this NPC.,no
-hawk,familiar,L4,covered,reuse,Tokens/Mob-Hawk.png,Mob-Hawk.png,,no
-black crow,pet; possible familiar,G1;L5,covered,reuse,Tokens/Mob-Crow.png,Mob-Crow.png,Pet advice; familiar annotation in L5 is uncertain.,no
-falcon,purchased pet,G3,covered,reuse,Tokens/Mob-Falcon.png,Mob-Falcon.png,,no
-young rat,familiar example,G1,covered,reuse,Tokens/Mob-Rat-Young.png,Mob-Rat-Young.png,Guide example; not a complete familiar roster.,no
-black wolf,charmable animal,N1,covered,reuse,Tokens/Mob-Wolf-Black.png,Mob-Wolf-Black.png,Charmability confirmed; frequency unmeasured.,no
-grey wolf,charmable animal,N1,later,adapt,Tokens/Mob-Wolf-Black.png,Mob-Wolf-Grey.png,Charmability confirmed; frequency unmeasured.,no
-mountain troll,guide-listed charmie,G2,next,reuse/adapt,Tokens/Troll-M-Mountain.png,Mob-Troll-Mountain.png,Player-race portrait is an art candidate.,no
-orkish shaman,guide-listed charmie,G2,next,adapt,,Mob-Orc-Shaman.png,Review existing orc portraits for a base.,no
-animated uruk,guide-listed charmie,G2,next,new,,Mob-Uruk-Animated.png,Do not use a living lithe orc as an exact match.,no
-huge troll,guide-listed charmie,G2,next,adapt,Tokens/Troll-M.png,Mob-Troll-Huge.png,Review the troll portrait collection.,no
-raging bear,guide-listed charmie,G2,next,adapt,Tokens/Bear-M.png,Mob-Bear-Raging.png,Bear art originated as player-form artwork.,no
-young ill-tempered stone giant,guide-listed charmie,G2,later,new,,Mob-Giant-Stone-Young-Ill-Tempered.png,Separate from the huge stone giant exclusion.,no
-ancient warg,guide-listed charmie,G2,later,adapt,Tokens/Mob-Warg-Ferocious.png,Mob-Warg-Ancient.png,Review age and silhouette; existing ferocious warg is not exact.,no
-warg pack-leader,guide-listed charmie,G2,later,adapt,Tokens/Mob-Warg-Ferocious.png,Mob-Warg-Pack-Leader.png,Not the black-and-silver wolf pack leader.,no
-grim wolverine,guide-listed charmie,G2,next,new,,Mob-Wolverine-Grim.png,Distinct species; do not reuse a wolf.,no
-dark wraith,guide-listed charmie,G2,later,adapt,Tokens/Mob-Shadow.png,Mob-Wraith-Dark.png,Shadow is only a visual base.,no
-grizzly bear,guide-listed charmie,G2,next,reuse/adapt,Tokens/Bear-M.png;Tokens/Bear-F.png,Mob-Bear-Grizzly.png,Review bear art as animal tokens without a Beorning identity.,no
-mountain lion,guide-listed charmie,G2,covered,reuse,Tokens/Mob-Lion-Mountain.png,Mob-Lion-Mountain.png,Do not treat this as a maned lion.,no
-tarantula,guide-listed charmie,G2,next,new,,Mob-Tarantula.png,Distinct from a tiny spider familiar assumption.,no
-thick tangle of dark vines,guide-listed charmie,G2,later,new,,Mob-Vines-Dark.png,Compact readable silhouette on alpha.,no
-thief (older lurks-here variant),guide-listed charmie,G2,hold,adapt,,,Exact current name needs confirmation; possible mugger rename.,no
-powerful lioness,guide-listed charmie,G2,next,new,,Mob-Lioness-Powerful.png,Mountain lion is not an exact species match.,no
-warhorse,guide-listed charmie,G2,later,review mount artwork,Tokens/Mount-Horse-Trained.png,,Keep Mount naming; no Mob duplicate required.,no
-hungry warg,guide-listed charmie,G2,covered,reuse,Tokens/Mount-Warg-Hungry.png,Mount-Warg-Hungry.png,Use existing mount asset for a dual-purpose companion.,no
-troll bitch,guide-listed charmie,G2,later,reuse/adapt,Tokens/Troll-F.png,Mob-Troll-Female.png,Filename proposal avoids forcing a player subrace.,no
-pack leader (catalogue identity unresolved),guide-listed charmie,G2,hold,review,,,Resolve whether this is the L1 wolf or another pack leader.,no
-thief (older is-here variant),guide-listed charmie,G2,hold,adapt,,,Exact current name needs confirmation; possible mugger rename.,no
-powerful wisent,guide-listed charmie,G2,later,adapt,Tokens/Mob-Bull-Wild.png,Mob-Wisent-Powerful.png,Existing bull is cattle-like; needs a wisent silhouette.,no
-malevolent bat,guide-listed charmie,G2,later,new,,Mob-Bat-Malevolent.png,Compact upper body with readable wings.,no
-ferocious warg,guide-listed charmie,G2,covered,reuse,Tokens/Mob-Warg-Ferocious.png,Mob-Warg-Ferocious.png,Already a specific Mob asset.,no
-young wisent,guide-listed charmie,G2,later,adapt,Tokens/Mob-Bull-Wild.png,Mob-Wisent-Young.png,Art base only; distinct bison-like animal.,no
-cavern wing (leader),guide-listed charmie,G2,later,new,,Mob-Cavern-Wing-Leader.png,Exact appearance and display name need capture.,no
-cavern wing (follower),guide-listed charmie,G2,later,new,,Mob-Cavern-Wing-Follower.png,May share species art after description review.,no
-a dwarf (unspecified charmie),guide-listed charmie,G2,hold,review,Tokens/Dwarf-M-Warrior.png,,Not assumed to be Clint.,no
-young mountain lion,guide-listed charmie,G2,later,adapt,Tokens/Mob-Lion-Mountain.png,Mob-Lion-Mountain-Young.png,Do not repeat old special-attack claims as current.,no
-huge stone giant,historical charmie; disputed current,G2;G1,excluded pending check,hold,,,G1 explicitly says no longer charmable; do not add to active generation queue.,no
-dark-maned lion,guide-only lead,G1,next,new,,Mob-Lion-Dark-Maned.png,"Create a distinct maned lion, not a mountain lion.",no
-black-scaled reptile,guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-tawny-coated bear,guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-huge bat,guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-goblin caves shaman,guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-Tharbad mage,guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-ABR goblin basher (identity uncertain),guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-woman associated with Malardil,guide-only lead,G1,hold,research,,,Guide lead only; identity and current availability need confirmation.,no
-butterfly,historical low-level charmie,S1,optional historical,new,,Mob-Butterfly.png,Not verified as a familiar or a common modern choice.,no
-Clint the Dwarf,quest follower,Q1,next,adapt,Tokens/Dwarf-M-Warrior.png,Mob-Dwarf-Clint.png,NPC follower; use actual Clint name after payload capture.,no
-Lonely Giant,quest follower,Q1,next,new,,Mob-Giant-Lonely.png,Friendly quest portrait; not a hostile stone-giant substitution.,no
-Annariel Tingliwinde,quest follower,Q1,next,adapt,Tokens/Elf-F-Sindar.png,Mob-Elf-Annariel-Tingliwinde.png,Art candidate does not establish Sindar subrace; grouping explicitly mentioned.,no
-Harle / aloof hobbit,quest follower,Q1,next,adapt,Tokens/Hobbit-M-Adventurer.png,Mob-Hobbit-Harle.png,Name changes during quest; capture both forms.,no
-Warrens captive hobbit,quest follower,Q1,next,adapt,Tokens/Hobbit-M-Younger-Traveller.png,Mob-Hobbit-Warrens-Captive.png,"Filename is descriptive, not a verified display name.",no
-Hobbiton shopkeeper's daughter,quest follower,Q1,later,new,,Mob-Hobbit-Shopkeepers-Daughter.png,Unarmed civilian child; no invented personal name.,no
-Sad farmer's twin children,quest follower,Q1,later,new,,,Capture collective versus separate group entries before choosing file count or aliases.,no
-citizen mercenary,hired companion,N2;G3,covered,reuse,Tokens/mob-Mercenary.png,Mob-Human-Citizen-Mercenary.png,Proposed corrected-case destination; original file retained.,no
+candidate,role,evidence,priority,art_action,proposed_filename,qualification,runtime_name_verified,existing_same_mob_image,image_scope,description_status,description_source_url,description_entry_name,visual_brief,framing,background
+mother eagle,charmie,L1;L2;L4;L5,hold,verify existing identity,,Existing eagle identity must be checked against the individual description; no replacement authorised merely to change its appearance.,no,Tokens/Mob-Eagle.png,coverage identity check,exact description needed before coverage decision,,,,full body,transparent alpha
+lithe orc,charmie,L2;L3,covered,keep existing,,,no,Tokens/Mob-Orc-Lithe.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+great wild boar,charmie,L1,first,new full-body image,Mob-Boar-Great-Wild.png,Bashpig is a nickname; a bull is not a boar.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+wolf pack leader,charmie,L1,first,new full-body image,Mob-Wolf-Pack-Leader.png,Distinct individual; do not repurpose or recolour the black wolf.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+hawk,familiar,L4,covered,keep existing,,,no,Tokens/Mob-Hawk.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+black crow,pet; possible familiar,G1;L5,covered,keep existing,,Pet advice; familiar annotation in L5 is uncertain.,no,Tokens/Mob-Crow.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+falcon,purchased pet,G3,covered,keep existing,,,no,Tokens/Mob-Falcon.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+young rat,familiar example,G1,covered,keep existing,,Guide example; not a complete familiar roster.,no,Tokens/Mob-Rat-Young.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+black wolf,charmable animal,N1,covered,keep existing,,Charmability confirmed; frequency unmeasured.,no,Tokens/Mob-Wolf-Black.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+grey wolf,charmable animal,N1,later,new full-body image,Mob-Wolf-Grey.png,Charmability confirmed; frequency unmeasured.,no,,missing individual,exact MumeDB entry read; visual brief prepared,https://mumedb.org/mob/a+grey+wolf/,a grey wolf,"A roughly five-foot-long wolf with a pronounced muzzle, abundant tail and grey fur whose tips carry a blue tinge.",full body,transparent alpha
+mountain troll,guide-listed charmie,G2,next,new full-body image,Mob-Troll-Mountain.png,Player troll portraits do not cover this full-body mob.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+orkish shaman,guide-listed charmie,G2,next,new full-body image,Mob-Orc-Shaman.png,New individual from its exact long description.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+animated uruk,guide-listed charmie,G2,next,new full-body image,Mob-Uruk-Animated.png,Do not use a living lithe orc as an exact match.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+huge troll,guide-listed charmie,G2,next,new full-body image,Mob-Troll-Huge.png,Player troll portraits do not cover this full-body mob.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+raging bear,guide-listed charmie,G2,next,new full-body image,Mob-Bear-Raging.png,Player bear-form portraits do not cover this individual mob.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+young ill-tempered stone giant,guide-listed charmie,G2,later,new full-body image,Mob-Giant-Stone-Young-Ill-Tempered.png,Separate from the huge stone giant exclusion.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+ancient warg,guide-listed charmie,G2,later,new full-body image,Mob-Warg-Ancient.png,Ferocious warg is a separate individual; no adaptation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+warg pack-leader,guide-listed charmie,G2,later,new full-body image,Mob-Warg-Pack-Leader.png,Not the black-and-silver wolf pack leader.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+grim wolverine,guide-listed charmie,G2,next,new full-body image,Mob-Wolverine-Grim.png,Distinct species; do not reuse a wolf.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+dark wraith,guide-listed charmie,G2,later,new full-body image,Mob-Wraith-Dark.png,Existing shadow is a separate mob; no adaptation.,no,,missing individual,exact MumeDB entry read; visual brief prepared,https://mumedb.org/mob/a+dark+wraith/,a dark wraith,"An unstable, translucent humanoid presence with drifting torn cloth and conspicuous bloodshot eyes without lids.",full body,transparent alpha
+grizzly bear,guide-listed charmie,G2,next,new full-body image,Mob-Bear-Grizzly.png,Player bear-form portraits do not cover this individual mob.,no,,missing individual,exact MumeDB entry read; visual brief prepared,https://mumedb.org/mob/a+grizzly+bear/,a grizzly bear,"A towering bear exceeding eight feet upright, with enormous paws comparable in size to a human head; alert and scenting the air.",full body,transparent alpha
+mountain lion,guide-listed charmie,G2,covered,keep existing,,Do not treat this as a maned lion.,no,Tokens/Mob-Lion-Mountain.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+tarantula,guide-listed charmie,G2,next,new full-body image,Mob-Tarantula.png,Distinct from a tiny spider familiar assumption.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+thick tangle of dark vines,guide-listed charmie,G2,later,new full-body image,Mob-Vines-Dark.png,Compact readable silhouette on alpha.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+thief (older lurks-here variant),guide-listed charmie,G2,hold,research,,Exact current name needs confirmation; possible mugger rename.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+powerful lioness,guide-listed charmie,G2,next,new full-body image,Mob-Lioness-Powerful.png,Mountain lion is not an exact species match.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+warhorse,guide-listed charmie,G2,later,new full-body image,Mount-Horse-Warhorse.png,A trained horse is not an exact match; confirm this mob identity and long description.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+hungry warg,guide-listed charmie,G2,later,new full-body image,Mob-Warg-Hungry.png,Existing mount image does not supply a full-body Mob image; confirm scope/identity before generation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+troll bitch,guide-listed charmie,G2,later,new full-body image,Mob-Troll-Female.png,Filename proposal avoids forcing a player subrace.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+pack leader (catalogue identity unresolved),guide-listed charmie,G2,hold,research,,Resolve whether this is the L1 wolf or another pack leader.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+thief (older is-here variant),guide-listed charmie,G2,hold,research,,Exact current name needs confirmation; possible mugger rename.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+powerful wisent,guide-listed charmie,G2,later,new full-body image,Mob-Wisent-Powerful.png,Wild bull is a different animal; no adaptation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+malevolent bat,guide-listed charmie,G2,later,new full-body image,Mob-Bat-Malevolent.png,Compact upper body with readable wings.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+ferocious warg,guide-listed charmie,G2,covered,keep existing,,Already a specific Mob asset.,no,Tokens/Mob-Warg-Ferocious.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha
+young wisent,guide-listed charmie,G2,later,new full-body image,Mob-Wisent-Young.png,Wild bull is a different animal; no adaptation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+cavern wing (leader),guide-listed charmie,G2,later,new full-body image,Mob-Cavern-Wing-Leader.png,Exact appearance and display name need capture.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+cavern wing (follower),guide-listed charmie,G2,later,new full-body image,Mob-Cavern-Wing-Follower.png,Individual description required; do not assume it shares another mob design.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+a dwarf (unspecified charmie),guide-listed charmie,G2,hold,research,,Exact identity unresolved; not assumed to be Clint.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+young mountain lion,guide-listed charmie,G2,later,new full-body image,Mob-Lion-Mountain-Young.png,Do not repeat old special-attack claims as current.,no,,missing individual,exact MumeDB entry read; visual brief prepared,https://mumedb.org/mob/a+young+mountain+lion/,a young mountain lion,"A youthful mountain lion with luxurious fur, light-footed movement and a stalking, camouflaged manner.",full body,transparent alpha
+huge stone giant,historical charmie; disputed current,G2;G1,excluded pending check,research,,G1 explicitly says no longer charmable; do not add to active generation queue.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+dark-maned lion,guide-only lead,G1,next,new full-body image,Mob-Lion-Dark-Maned.png,"Create a distinct maned lion, not a mountain lion.",no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+black-scaled reptile,guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+tawny-coated bear,guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+huge bat,guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description found; companion relevance still on hold,https://mumedb.org/mob/a+huge+bat/,a huge bat,"A very large, strong female bat with broad, prominently veined wings.",full body,transparent alpha
+goblin caves shaman,guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Tharbad mage,guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+ABR goblin basher (identity uncertain),guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+woman associated with Malardil,guide-only lead,G1,hold,research,,Guide lead only; identity and current availability need confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+butterfly,historical low-level charmie,S1,hold,research,Mob-Butterfly.png,"MumeDB describes changing translucent coloured planes, not an ordinary insect. Confirm this is the intended historical charmie before generating.",no,,missing individual,identity check: description is supernatural; historical charmie identity unresolved,https://mumedb.org/mob/a+butterfly/,a butterfly,,full body,transparent alpha
+Clint the Dwarf,quest follower,Q1,next,new full-body image,Mob-Dwarf-Clint.png,New individual from his own long description; no dwarf portrait adaptation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Lonely Giant,quest follower,Q1,next,new full-body image,Mob-Giant-Lonely.png,Friendly quest portrait; not a hostile stone-giant substitution.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Annariel Tingliwinde,quest follower,Q1,next,new full-body image,Mob-Elf-Annariel-Tingliwinde.png,New individual from her own long description; subrace not established.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Harle / aloof hobbit,quest follower,Q1,next,new full-body image,Mob-Hobbit-Harle.png,New individual from his own long description; capture both naming states.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Warrens captive hobbit,quest follower,Q1,next,new full-body image,Mob-Hobbit-Warrens-Captive.png,New individual from his own long description; current display name needs confirmation.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Hobbiton shopkeeper's daughter,quest follower,Q1,later,new full-body image,Mob-Hobbit-Shopkeepers-Daughter.png,Unarmed civilian child; no invented personal name.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+Sad farmer's twin children,quest follower,Q1,later,new full-body image,,Capture collective versus separate group entries before choosing file count or aliases.,no,,missing individual,exact description not yet found,,,,full body,transparent alpha
+citizen mercenary,hired companion,N2;G3,covered,keep existing,,Keep the existing full-body mercenary for its current identity; no new image or rename.,no,Tokens/mob-Mercenary.png,existing mob; no generation,not required for replacement; retain existing,,,,full body,transparent alpha

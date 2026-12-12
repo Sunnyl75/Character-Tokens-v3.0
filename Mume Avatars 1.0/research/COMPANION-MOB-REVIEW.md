@@ -4,6 +4,14 @@ Reviewed 12 December 2026 against `Tokens/` at commit `6a4987a677043f496f498b332
 
 The Mob collection is for likely player companions: summoned familiars, purchased pets, charmed creatures, hired helpers and temporary quest followers. It is not intended to illustrate every monster in MUME. Mounts retain their own naming convention, even where a mount is also ordered in combat.
 
+## Confirmed production scope
+
+**Only missing mobs need new images. All mob images are full body on genuine transparent alpha**, including humanoid NPCs and named quest followers. Existing mob images remain for their current identities. Do not repurpose a full-body mobile, player portrait or mount head to stand for another mob.
+
+Build each missing individual from its own long description, using the supplied [MumeDB mob directory](https://mumedb.org/mobs/) and recording the exact entry. Follow [MOB-IMAGE-STANDARD.md](../MOB-IMAGE-STANDARD.md). Player race/subrace avatars retain their separate head-and-shoulders crop.
+
+[MumeDB description checks](MUMEDB-DESCRIPTION-REVIEW.md) record four exact missing-mob entries with prepared full-body prompts, plus unresolved names and similar entries that must not be substituted.
+
 ## What the evidence supports
 
 **Mother eagle and lithe orc are the best-supported recurring choices in the logs inspected.** The great wild boar and wolf pack leaders also have direct combat-follower evidence. Other candidates below are recommendations from player guides, rather than measured popularity. There is no usage census here, and historical logs cannot establish today's frequency.
@@ -22,20 +30,21 @@ Elvenrunes' public log index and player tips were checked. Its keyword-search en
 
 ## Image priorities
 
-These are art-production priorities inferred from evidence and current coverage, not a ranking of game strength. The accompanying [coverage CSV](companion-mob-coverage.csv) keeps source IDs, candidate files, proposed filenames and uncertainty together.
+These priorities combine gameplay evidence with missing individual identities, not game strength. The [coverage CSV](companion-mob-coverage.csv) records source IDs and description status. A similar animal, player-race portrait or differently named NPC does not count as coverage for an individual.
 
-| Priority | Candidate | Existing artwork / recommendation |
+| Priority | Candidate | Production decision |
 |---|---|---|
-| First | Great wild boar / bashpig | Missing. Create a tusked boar. `Mob-Bull-Wild.png` is a different animal. |
-| First | Mother eagle | `Mob-Eagle.png` is available, but its white head resembles a bald eagle. Keep as a review candidate; a dedicated version would improve specificity. |
-| First | Wolf pack leader | `Mob-Wolf-Black.png` is a useful base; add the documented silver markings for this specific wolf. |
-| First | Lithe orc | Already covered by `Mob-Orc-Lithe.png`. |
-| Next | Grizzly bear; raging bear | `Bear-M.png` / `Bear-F.png` provide bear bases. They were player-form tokens; reuse is an art decision and does not make the NPC a Beorning. |
-| Next | Mountain troll; huge troll | `Troll-M-Mountain.png` is a candidate for the former. Review the other troll portraits before commissioning a separate huge troll. |
-| Next | Orkish shaman; animated uruk | Missing specific Mob artwork; review existing orc portraits as adaptation bases. |
-| Next | Grim wolverine; tarantula; lion varieties | Wolverine and tarantula are absent. Keep mountain lion separate from a dark-maned lion or powerful lioness. |
-| Later | Young stone giant; dark wraith; dark vines; bat; wisent | Gaps or adaptations; `Mob-Shadow.png` is a possible visual starting point for a wraith, not an exact identity match. |
-| Covered | Falcon; hawk; black crow; mountain lion; ferocious warg; black wolf | Existing files provide useful coverage. A pet, familiar and charmie of the same appearance can share art. |
+| First | Great wild boar / bashpig | Missing: new full-body image from its own long description. The wild bull is a different animal. |
+| Check identity | Mother eagle | Keep the existing eagle as-is; confirm its intended identity against the individual description before declaring mother eagle missing. |
+| First | Wolf pack leader | Missing specific individual: new full-body image. Do not recolour the existing black wolf. |
+| Existing | Lithe orc | Keep `Mob-Orc-Lithe.png`; no new image. |
+| Next | Grizzly bear; raging bear | New individual full-body images. Player Beorning bear forms do not fill these mob slots. |
+| Next | Mountain troll; huge troll | New full-body images from their individual descriptions. Player troll portraits do not fill these slots. |
+| Next | Orkish shaman; animated uruk | New full-body individuals; do not adapt player portraits. |
+| Next | Grim wolverine; tarantula; dark-maned lion; powerful lioness | New images once each exact description is found. Similar species or names must not be substituted. |
+| Later | Young stone giant; dark wraith; dark vines; bat; wisent | New full-body images after description/identity checks. The existing shadow does not stand in for the wraith. |
+| Existing | Falcon; hawk; black crow; young rat; mountain lion; ferocious warg; black wolf | Keep their existing Mob files; no replacement or regeneration. |
+
 
 The extended charmie catalogue comes from the [Monster Handbook](https://mumewiki.kalka.org/mumemonsterhandbook#charmies) and the [Rare Useful Information guide](https://docs.mume.org/wiki/pages/General_guide_with_rare_useful_information#charmies). These overlap substantially and are not independent population samples.
 
@@ -49,14 +58,14 @@ The [quest accounts](https://mumewiki.kalka.org/mumequests) document the followi
 
 | NPC | Documented role | Image decision |
 |---|---|---|
-| Clint the Dwarf | Temporary combat helper after beer and axe; can bash doors | Adapt `Dwarf-M-Warrior.png`; create `Mob-Dwarf-Clint.png`. |
-| Lonely Giant | Follows during the bannock quest; later carries the player home | New friendly giant portrait, `Mob-Giant-Lonely.png`. |
-| Annariel Tingliwinde | Captive elf escorted home to Ithildir | `Elf-F-Sindar.png` is a plausible visual base, not evidence of her subrace. Use `Mob-Elf-Annariel-Tingliwinde.png`. |
-| Harle / aloof hobbit | Escort to Tom Bombadil and Treebeard | Adapt `Hobbit-M-Adventurer.png`; `Mob-Hobbit-Harle.png`. |
-| Warrens captive hobbit | Rescued and escorted to the Stoor village | Adapt `Hobbit-M-Younger-Traveller.png`; `Mob-Hobbit-Warrens-Captive.png`. Exact server name needs capture. |
-| Hobbiton shopkeeper's daughter | Lost child follows home | New unarmed portrait, `Mob-Hobbit-Shopkeepers-Daughter.png`. Existing female scouts look too combat oriented. |
-| Sad farmer's twin children | Rescued from Nagash and taken home | New child portraits; confirm whether GMCP exposes one collective entry or two before deciding the final asset count and names. |
-| Citizen mercenary | Hired helper, separately confirmed by official news | Reuse `Tokens/mob-Mercenary.png`; proposed copy name `Mob-Human-Citizen-Mercenary.png`. |
+| Clint the Dwarf | Temporary combat helper after beer and axe; can bash doors | Missing: new full-body individual from his description; `Mob-Dwarf-Clint.png`. |
+| Lonely Giant | Follows during the bannock quest; later carries the player home | Missing: new full-body individual; `Mob-Giant-Lonely.png`. |
+| Annariel Tingliwinde | Captive elf escorted home to Ithildir | Missing: new full-body individual; `Mob-Elf-Annariel-Tingliwinde.png`. |
+| Harle / aloof hobbit | Escort to Tom Bombadil and Treebeard | Missing: new full-body individual; `Mob-Hobbit-Harle.png`. |
+| Warrens captive hobbit | Rescued and escorted to the Stoor village | Missing: new full-body individual; descriptive filename `Mob-Hobbit-Warrens-Captive.png` pending exact name. |
+| Hobbiton shopkeeper's daughter | Lost child follows home | Missing: new full-body individual; `Mob-Hobbit-Shopkeepers-Daughter.png`. |
+| Sad farmer's twin children | Rescued from Nagash and taken home | Missing: new full-body designs from their descriptions; confirm collective versus separate group entries before choosing file count. |
+| Citizen mercenary | Hired helper, separately confirmed by official news | Keep `Tokens/mob-Mercenary.png` for its current identity. No new image or rename in this pass. |
 
 These named NPCs do not need invented opposite-sex counterparts. Male/female requirements remain appropriate for player subrace defaults; named followers should reflect the actual NPC. Do not infer unspecified subrace, age, clothing colour or facial features as lore.
 
@@ -70,9 +79,9 @@ All 22 current Mob files are retained in [the inventory](mob-image-inventory.csv
 
 ## Art and matching instructions
 
-Use the approved inked medieval-fantasy comic style and genuine alpha from [the avatar standard](../AVATAR-STANDARD.md). Every humanoid companion uses the same tight head-and-shoulders framing. Animal heads or compact upper-body silhouettes should stay large and legible; avoid shrinking a whole large creature into the portrait. Keep each recognisable species distinct.
+Use the full-body composition and description workflow in [MOB-IMAGE-STANDARD.md](../MOB-IMAGE-STANDARD.md). Match the existing medieval-fantasy comic rendering and genuine alpha. Keep the entire figure visible, including feet, tails, wings and supported equipment, within a square canvas with a small transparent margin.
 
-The following are proposed art directions, not descriptions extracted from MUME: Clint with a practical travelling collar and well-kept beard; a gentle, weary expression for the Lonely Giant; travel-worn civilian layers for Annariel; everyday Shire clothing for Harle; simple worn clothing for rescued captives. Avoid class emblems, elaborate weapons or a baking scene. Do not copy combat rage from troll/bear art onto a friendly quest giant.
+The exact mob's long description controls anatomy, colouring, clothing and individual features. Prior guesses about Clint's beard, the Lonely Giant's expression or Annariel's clothing are withdrawn as design instructions. Read their individual descriptions first and label any necessary artistic choices separately. No existing mobile or player portrait is an adaptation base for a missing mob.
 
 Proposed filenames are asset labels, **not confirmed runtime aliases**. Preserve actual game descriptors rather than inventing coat varieties. Before implementation, capture `group` and the relevant GMCP group payload for each quest/hired follower; record name, race, NPC flag/identifier if present and whether separate twins appear. Following does not automatically establish that MMapper receives a group entry. No matching code, source PNG, or crop was changed by this review.
 
@@ -94,4 +103,4 @@ Proposed filenames are asset labels, **not confirmed runtime aliases**. Preserve
 | H1 | [Call familiar help](https://mume.org/help/call_familiar) | Official current help; species list absent |
 | S1 | [Strategies](https://mumewiki.kalka.org/mumestrategies) | Historical tactical example |
 
-No images were generated or copied during this research pass. The original conversation ZIP remains an initial snapshot; the live files and manifest carry this update.
+No images were generated or copied during this research pass. The production scope was subsequently corrected to missing individuals only, with full-body framing and MumeDB long descriptions. The original conversation ZIP remains an initial snapshot; the live files and manifest carry this update.

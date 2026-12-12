@@ -10,7 +10,9 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 
 ## Companion mobs, pets and quest followers
 
-[Companion mob review](research/COMPANION-MOB-REVIEW.md) records the intended companion scope, gameplay-log evidence, quest followers, image reuse candidates and gaps. [Coverage table](research/companion-mob-coverage.csv) and [all 22 existing Mob images](research/mob-image-inventory.csv) distinguish verified use, guide recommendations and unresolved cases. The huge stone giant is held out because sources conflict about its current charmability.
+[Companion mob review](research/COMPANION-MOB-REVIEW.md) records gameplay-log evidence, quest followers and missing individual mobs. [Mob image standard](MOB-IMAGE-STANDARD.md): generate only missing mobs, as full-body images on alpha, from their own MumeDB long descriptions. Existing Mob images stay with their current identities; player portraits and other mobs are not adaptation bases. [Coverage table](research/companion-mob-coverage.csv) and [all 22 existing Mob images](research/mob-image-inventory.csv) distinguish verified use, guide recommendations and unresolved cases. The huge stone giant is held out because sources conflict about its current charmability.
+
+[MumeDB description checks](research/MUMEDB-DESCRIPTION-REVIEW.md) and [four missing-mob prompts](prompts/missing-mob-prompts.csv) record the first exact description matches; other individual descriptions remain pending.
 
 ## Candidates ready for review
 

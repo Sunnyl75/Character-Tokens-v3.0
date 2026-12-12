@@ -1,8 +1,8 @@
 # MUME avatar standard — version 1.0
 
-Confirmed by Lewis on 12 December 2026. This file is the durable project reference for all subsequent character images.
+Confirmed by Lewis on 12 December 2026. This file is the durable project reference for player character avatars. Companion mobs, including humanoid NPCs, use the separate full-body [mob image standard](MOB-IMAGE-STANDARD.md); only missing mobs need new images.
 
-## Approved crop — applies to every character
+## Approved crop — applies to every player character avatar
 
 Use [Dwarf-F-Firebeard.png](images/Dwarf-F-Firebeard.png) as the composition reference.
 

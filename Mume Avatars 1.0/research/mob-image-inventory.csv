@@ -1,23 +1,23 @@
-existing_file,reviewed_role,review_note
-Tokens/Mob-Bee.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Bull-Wild.png,existing companion art; role unverified,Cattle-like bull; not a substitute for a wild boar; wisent needs adaptation.
-Tokens/Mob-Cat-black_and_white.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Cat.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Crow.png,purchased pet; possible familiar,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Dog-Little.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Eagle.png,charmie art candidate: mother eagle,White-headed art; review identity before assigning mother eagle.
-Tokens/Mob-Falcon.png,purchased pet,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Fox.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Hawk.png,familiar,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Lion-Mountain.png,guide-listed charmie,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Orc-Lithe.png,charmie,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Pigeon.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Rabbit.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Rat-Young.png,familiar example,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Shadow.png,raised-companion artwork; wraith adaptation candidate,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Snake-Garden.png,historical snake-charmie art candidate,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Squirrel-Black.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Toad.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Warg-Ferocious.png,guide-listed charmie,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/Mob-Wolf-Black.png,officially charmable,Retain; species-specific familiar/charm frequency not established in this pass.
-Tokens/mob-Mercenary.png,hired companion,Retain; species-specific familiar/charm frequency not established in this pass.
+existing_file,reviewed_role,review_note,generation_action
+Tokens/Mob-Bee.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Bull-Wild.png,existing companion art; role unverified,Existing bull retained for its current mob; cannot represent boar or wisent.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Cat-black_and_white.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Cat.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Crow.png,purchased pet; possible familiar,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Dog-Little.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Eagle.png,existing companion art; precise identity needs confirmation,Existing eagle retained; verify intended identity before declaring mother eagle covered or missing.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Falcon.png,purchased pet,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Fox.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Hawk.png,familiar,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Lion-Mountain.png,guide-listed charmie,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Orc-Lithe.png,charmie,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Pigeon.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Rabbit.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Rat-Young.png,familiar example,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Shadow.png,existing companion art; precise identity needs confirmation,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Snake-Garden.png,existing companion art; precise identity needs confirmation,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Squirrel-Black.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Toad.png,existing companion art; role unverified,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Warg-Ferocious.png,guide-listed charmie,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/Mob-Wolf-Black.png,officially charmable,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration
+Tokens/mob-Mercenary.png,hired companion,Retain; species-specific familiar/charm frequency not established in this pass.,retain existing full-body image for current mob; no regeneration

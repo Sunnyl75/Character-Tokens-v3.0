@@ -1,8 +1,8 @@
 [
   {
     "path": "AVATAR-STANDARD.md",
-    "size_bytes": 4038,
-    "sha256": "9a283d7e3435f155f8947e6580f1106909e79cabda93c9e5602fcf09ae586e5b"
+    "size_bytes": 4193,
+    "sha256": "ff4e01f9ff6a14048dd50bb3c9821b090de2704803dbd5b8c9376d7907804a4f"
   },
   {
     "path": "For Review/Alternatives/Dwarf-F-Firebeard.png",
@@ -285,14 +285,19 @@
     "sha256": "066bb579a839817a9a1e5866790080a53397b6744b9cc386a6c4542f827d91b7"
   },
   {
+    "path": "MOB-IMAGE-STANDARD.md",
+    "size_bytes": 2068,
+    "sha256": "884230ebdd47922290b4aefe81b0765d12492c575d2a9fb378d38a77c7a63b6c"
+  },
+  {
     "path": "MOUNT-NAMING.md",
     "size_bytes": 3389,
     "sha256": "c6b3ddcf524af718fc2343126f508750dc9611faafe0612abe17cfc844ae4f3f"
   },
   {
     "path": "README.md",
-    "size_bytes": 4621,
-    "sha256": "aea32ca430e781f1aa89943b810c9b3554fb77c083ed1879748e0183c0edded3"
+    "size_bytes": 5066,
+    "sha256": "57eb8ed7a0f712a93ea0bf517f7495829f60a9363f42729960354af5a6f53091"
   },
   {
     "path": "images/Dwarf-F-Firebeard-initial.png",
@@ -320,6 +325,11 @@
     "sha256": "13e15e9929abd18aafc557e026255d35dcfc95443526fab627bcc3f439804a35"
   },
   {
+    "path": "prompts/missing-mob-prompts.csv",
+    "size_bytes": 5161,
+    "sha256": "256c58c8644df8a2a6b3503092d6a5952cba1e68c80e095c40b6e96c85f50200"
+  },
+  {
     "path": "prompts/mume-subrace-plan.json",
     "size_bytes": 195370,
     "sha256": "51f1073a62de17e69a9b0f2fdf725522be2e4582efb513e514931be9474ec69f"
@@ -331,8 +341,8 @@
   },
   {
     "path": "research/COMPANION-MOB-REVIEW.md",
-    "size_bytes": 11780,
-    "sha256": "1c02d7820be06bad8b3e684ba783a8e3a5536f40edd042921e62316bbff7a1ac"
+    "size_bytes": 12520,
+    "sha256": "10c0992cea0ac1a274a423842aca268229989d544fcd239814f7af9808bb0ff5"
   },
   {
     "path": "research/MOUNT-REVIEW.md",
@@ -340,9 +350,14 @@
     "sha256": "751bb213f7a2b3256b25ae2c396e8d952c6b2f806b88e31b8bc59516b7bf37b1"
   },
   {
+    "path": "research/MUMEDB-DESCRIPTION-REVIEW.md",
+    "size_bytes": 4043,
+    "sha256": "20d2a76790c2439c0acad09bc3972fd89bd418ade7c496de72455840755b063f"
+  },
+  {
     "path": "research/companion-mob-coverage.csv",
-    "size_bytes": 8065,
-    "sha256": "266f378ffaad6d7db88e4aff1ab4ec655322fac221251646a470be00714a00b0"
+    "size_bytes": 14306,
+    "sha256": "1c7399bacdab23d7a980981d8708e3dfe56d8cc69e48043b2879f544baa6599a"
   },
   {
     "path": "research/contact-sheets/other-sheet.jpg",
@@ -376,8 +391,8 @@
   },
   {
     "path": "research/mob-image-inventory.csv",
-    "size_bytes": 3024,
-    "sha256": "ca1445d301e66a9776b803d42ec7a6b07afa85a8d2bbcaab704af23e50f3c719"
+    "size_bytes": 4535,
+    "sha256": "ddfe8d39c4b778565a4d2bd43f41306d91ac001349b958865cccf5b2a0d3cd7b"
   },
   {
     "path": "research/mount-artwork-options.csv",
