@@ -1,0 +1,97 @@
+# Companion mob image review
+
+Reviewed 12 December 2026 against `Tokens/` at commit `6a4987a677043f496f498b3324b35e1179530588`.
+
+The Mob collection is for likely player companions: summoned familiars, purchased pets, charmed creatures, hired helpers and temporary quest followers. It is not intended to illustrate every monster in MUME. Mounts retain their own naming convention, even where a mount is also ordered in combat.
+
+## What the evidence supports
+
+**Mother eagle and lithe orc are the best-supported recurring choices in the logs inspected.** The great wild boar and wolf pack leaders also have direct combat-follower evidence. Other candidates below are recommendations from player guides, rather than measured popularity. There is no usage census here, and historical logs cannot establish today's frequency.
+
+| Evidence | Observation | Source |
+|---|---|---|
+| Multiple logs | Mother eagles receive player orders in several separate sessions | [Marvels of MUME, 3 August 2014](https://sites.google.com/site/greyc4t/home/marvels-of-mume), [Alirn's zoo, 7 May 2015](https://sites.google.com/site/greyc4t/home/alirns-zoo), [Lowbie BN power, 11 September 2015](https://sites.google.com/site/greyc4t/home/lowbie-bn-power), [Welcome to MUME, 14 December 2015](https://sites.google.com/site/greyc4t/home/welcome-to-mume) |
+| Multiple logs | Lithe orcs accompany players and obey combat orders | [Marvels of MUME](https://sites.google.com/site/greyc4t/home/marvels-of-mume), [Lithes ftw](https://sites.google.com/site/greyc4t/home/lithes-ftw) |
+| Direct log | Alirn commands three wolf pack leaders and a great wild boar; the wolves have black-and-silver coats | [Alirn's zoo](https://sites.google.com/site/greyc4t/home/alirns-zoo) |
+| Direct log | A hawk moves after a command addressed to the familiar | [Lowbie BN power](https://sites.google.com/site/greyc4t/home/lowbie-bn-power) |
+| Player advice | Falcons are purchased for parry splitting | [Ranger guide](https://docs.mume.org/wiki/pages/Newbie_Guide_to_Ranger_Skills) |
+| Official change | Ordinary grey and black wolves became charmable in July 2021 | [Game news 2626](https://mume.org/news/game/2626.php) |
+| Official current evidence | Citizen mercenaries remain hireable; contracts changed in July 2026 | [Game news 2794](https://ewww.mume.org/news/game/2794.php) |
+
+Elvenrunes' public log index and player tips were checked. Its keyword-search endpoint required authentication, limiting archive coverage. The separate public greyc4t archive supplied the direct order/follow examples above. [Tekel's 2017 account](https://mumeresource.wordpress.com/2017/11/30/tekel-fights-a-man/) only *suspects* a mother eagle was charmed, so it is corroborative context rather than proof. Crow entries marked `FAMILIAR?` in a client log are also uncertain; that annotation alone is not server confirmation.
+
+## Image priorities
+
+These are art-production priorities inferred from evidence and current coverage, not a ranking of game strength. The accompanying [coverage CSV](companion-mob-coverage.csv) keeps source IDs, candidate files, proposed filenames and uncertainty together.
+
+| Priority | Candidate | Existing artwork / recommendation |
+|---|---|---|
+| First | Great wild boar / bashpig | Missing. Create a tusked boar. `Mob-Bull-Wild.png` is a different animal. |
+| First | Mother eagle | `Mob-Eagle.png` is available, but its white head resembles a bald eagle. Keep as a review candidate; a dedicated version would improve specificity. |
+| First | Wolf pack leader | `Mob-Wolf-Black.png` is a useful base; add the documented silver markings for this specific wolf. |
+| First | Lithe orc | Already covered by `Mob-Orc-Lithe.png`. |
+| Next | Grizzly bear; raging bear | `Bear-M.png` / `Bear-F.png` provide bear bases. They were player-form tokens; reuse is an art decision and does not make the NPC a Beorning. |
+| Next | Mountain troll; huge troll | `Troll-M-Mountain.png` is a candidate for the former. Review the other troll portraits before commissioning a separate huge troll. |
+| Next | Orkish shaman; animated uruk | Missing specific Mob artwork; review existing orc portraits as adaptation bases. |
+| Next | Grim wolverine; tarantula; lion varieties | Wolverine and tarantula are absent. Keep mountain lion separate from a dark-maned lion or powerful lioness. |
+| Later | Young stone giant; dark wraith; dark vines; bat; wisent | Gaps or adaptations; `Mob-Shadow.png` is a possible visual starting point for a wraith, not an exact identity match. |
+| Covered | Falcon; hawk; black crow; mountain lion; ferocious warg; black wolf | Existing files provide useful coverage. A pet, familiar and charmie of the same appearance can share art. |
+
+The extended charmie catalogue comes from the [Monster Handbook](https://mumewiki.kalka.org/mumemonsterhandbook#charmies) and the [Rare Useful Information guide](https://docs.mume.org/wiki/pages/General_guide_with_rare_useful_information#charmies). These overlap substantially and are not independent population samples.
+
+**One material contradiction:** the older handbook lists the huge stone giant, but the Rare Useful Information guide says it is no longer charmable. Exclude that variant from the production queue pending a current check. This does not exclude the separately listed young ill-tempered stone giant, or the unrelated Lonely Giant quest follower.
+
+Other guide-only leads include a black-scaled reptile, tawny-coated bear, goblin shaman, Tharbad mage and a woman associated with Malardil. The guide itself questions some identities. Keep these as research leads until the exact current display names and use are confirmed. It also questions whether an older thief name became mugger. Do not hard-code these uncertain names.
+
+## Special followers
+
+The [quest accounts](https://mumewiki.kalka.org/mumequests) document the following. Annariel is explicitly described as needing to be grouped; the other accounts establish following, not their exact GMCP representation.
+
+| NPC | Documented role | Image decision |
+|---|---|---|
+| Clint the Dwarf | Temporary combat helper after beer and axe; can bash doors | Adapt `Dwarf-M-Warrior.png`; create `Mob-Dwarf-Clint.png`. |
+| Lonely Giant | Follows during the bannock quest; later carries the player home | New friendly giant portrait, `Mob-Giant-Lonely.png`. |
+| Annariel Tingliwinde | Captive elf escorted home to Ithildir | `Elf-F-Sindar.png` is a plausible visual base, not evidence of her subrace. Use `Mob-Elf-Annariel-Tingliwinde.png`. |
+| Harle / aloof hobbit | Escort to Tom Bombadil and Treebeard | Adapt `Hobbit-M-Adventurer.png`; `Mob-Hobbit-Harle.png`. |
+| Warrens captive hobbit | Rescued and escorted to the Stoor village | Adapt `Hobbit-M-Younger-Traveller.png`; `Mob-Hobbit-Warrens-Captive.png`. Exact server name needs capture. |
+| Hobbiton shopkeeper's daughter | Lost child follows home | New unarmed portrait, `Mob-Hobbit-Shopkeepers-Daughter.png`. Existing female scouts look too combat oriented. |
+| Sad farmer's twin children | Rescued from Nagash and taken home | New child portraits; confirm whether GMCP exposes one collective entry or two before deciding the final asset count and names. |
+| Citizen mercenary | Hired helper, separately confirmed by official news | Reuse `Tokens/mob-Mercenary.png`; proposed copy name `Mob-Human-Citizen-Mercenary.png`. |
+
+These named NPCs do not need invented opposite-sex counterparts. Male/female requirements remain appropriate for player subrace defaults; named followers should reflect the actual NPC. Do not infer unspecified subrace, age, clothing colour or facial features as lore.
+
+## Familiars and existing small animals
+
+[Official help](https://mume.org/help/call_familiar) describes a summoned small animal and remote commands, but does not enumerate every form. Hawk is directly demonstrated in a log; the guide's familiar example mentions young-rat tracks. This review does **not** certify the other small-animal tokens as an exhaustive familiar roster.
+
+All 22 current Mob files are retained in [the inventory](mob-image-inventory.csv), including the cats, bee, dog, fox, pigeon, rabbit, snake, squirrel and toad. Existing art alone is not evidence that a species is summoned or frequently charmed. There is no basis here to commission additional small species such as owls simply because they are conventional fantasy familiars.
+
+[Historical Willow tactics](https://mumewiki.kalka.org/mumestrategies) mention low-level snakes and butterflies as parry splitters. Snake art exists; butterfly art does not. Record butterfly as an optional historical case, not a high-priority contemporary default or a confirmed familiar.
+
+## Art and matching instructions
+
+Use the approved inked medieval-fantasy comic style and genuine alpha from [the avatar standard](../AVATAR-STANDARD.md). Every humanoid companion uses the same tight head-and-shoulders framing. Animal heads or compact upper-body silhouettes should stay large and legible; avoid shrinking a whole large creature into the portrait. Keep each recognisable species distinct.
+
+The following are proposed art directions, not descriptions extracted from MUME: Clint with a practical travelling collar and well-kept beard; a gentle, weary expression for the Lonely Giant; travel-worn civilian layers for Annariel; everyday Shire clothing for Harle; simple worn clothing for rescued captives. Avoid class emblems, elaborate weapons or a baking scene. Do not copy combat rage from troll/bear art onto a friendly quest giant.
+
+Proposed filenames are asset labels, **not confirmed runtime aliases**. Preserve actual game descriptors rather than inventing coat varieties. Before implementation, capture `group` and the relevant GMCP group payload for each quest/hired follower; record name, race, NPC flag/identifier if present and whether separate twins appear. Following does not automatically establish that MMapper receives a group entry. No matching code, source PNG, or crop was changed by this review.
+
+## Source register
+
+| ID | Source | Evidence class |
+|---|---|---|
+| L1 | [Alirn's zoo](https://sites.google.com/site/greyc4t/home/alirns-zoo) | Direct gameplay log, 7 May 2015 |
+| L2 | [Marvels of MUME](https://sites.google.com/site/greyc4t/home/marvels-of-mume) | Direct gameplay log, 3 August 2014 |
+| L3 | [Lithes ftw](https://sites.google.com/site/greyc4t/home/lithes-ftw) | Direct gameplay log; date not established here |
+| L4 | [Lowbie BN power](https://sites.google.com/site/greyc4t/home/lowbie-bn-power) | Direct gameplay log, 11 September 2015 |
+| L5 | [Welcome to MUME](https://sites.google.com/site/greyc4t/home/welcome-to-mume) | Direct gameplay log, 14 December 2015 |
+| G1 | [Rare Useful Information](https://docs.mume.org/wiki/pages/General_guide_with_rare_useful_information) | Community guide; mixes tests, advice and explicitly uncertain claims |
+| G2 | [Monster Handbook](https://mumewiki.kalka.org/mumemonsterhandbook) | Community catalogue; historical entries can be stale |
+| G3 | [Ranger guide](https://docs.mume.org/wiki/pages/Newbie_Guide_to_Ranger_Skills) | Community pet examples |
+| Q1 | [Quest accounts](https://mumewiki.kalka.org/mumequests) | Community walkthroughs; no per-section observation dates |
+| N1 | [News 2626](https://mume.org/news/game/2626.php) | Official, 22 July 2021 |
+| N2 | [News 2794](https://ewww.mume.org/news/game/2794.php) | Official, 5 July 2026 |
+| H1 | [Call familiar help](https://mume.org/help/call_familiar) | Official current help; species list absent |
+| S1 | [Strategies](https://mumewiki.kalka.org/mumestrategies) | Historical tactical example |
+
+No images were generated or copied during this research pass. The original conversation ZIP remains an initial snapshot; the live files and manifest carry this update.

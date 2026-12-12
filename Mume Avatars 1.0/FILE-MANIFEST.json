@@ -291,8 +291,8 @@
   },
   {
     "path": "README.md",
-    "size_bytes": 4126,
-    "sha256": "484fce14ca1c8e55509ba1f73c8e26f80c47f5311b081889593c7541d316e5d6"
+    "size_bytes": 4621,
+    "sha256": "aea32ca430e781f1aa89943b810c9b3554fb77c083ed1879748e0183c0edded3"
   },
   {
     "path": "images/Dwarf-F-Firebeard-initial.png",
@@ -330,9 +330,19 @@
     "sha256": "f1a4cf88b8b39efd7b2602a304c75b8377e58d54d30ea7a07d38a68a23c36e41"
   },
   {
+    "path": "research/COMPANION-MOB-REVIEW.md",
+    "size_bytes": 11780,
+    "sha256": "1c02d7820be06bad8b3e684ba783a8e3a5536f40edd042921e62316bbff7a1ac"
+  },
+  {
     "path": "research/MOUNT-REVIEW.md",
     "size_bytes": 10416,
     "sha256": "751bb213f7a2b3256b25ae2c396e8d952c6b2f806b88e31b8bc59516b7bf37b1"
+  },
+  {
+    "path": "research/companion-mob-coverage.csv",
+    "size_bytes": 8065,
+    "sha256": "266f378ffaad6d7db88e4aff1ab4ec655322fac221251646a470be00714a00b0"
   },
   {
     "path": "research/contact-sheets/other-sheet.jpg",
@@ -363,6 +373,11 @@
     "path": "research/image-audit.json",
     "size_bytes": 37234,
     "sha256": "882ecda5bfaf1fa09ffba750ca08698b4727320363ed5d8e4e7ab0fd60e2f1d4"
+  },
+  {
+    "path": "research/mob-image-inventory.csv",
+    "size_bytes": 3024,
+    "sha256": "ca1445d301e66a9776b803d42ec7a6b07afa85a8d2bbcaab704af23e50f3c719"
   },
   {
     "path": "research/mount-artwork-options.csv",

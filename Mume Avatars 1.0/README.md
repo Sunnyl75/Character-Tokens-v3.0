@@ -8,6 +8,10 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 
 [Mount naming](MOUNT-NAMING.md) records the confirmed Mount-Species-Variety rule: game descriptor first, visible coat colour/pattern only when no descriptor exists, and no Generic labels. Dales and the other listed filenames are corrected without changing image pixels. [Additional mount artwork options](research/mount-artwork-options.csv) are recorded for future work.
 
+## Companion mobs, pets and quest followers
+
+[Companion mob review](research/COMPANION-MOB-REVIEW.md) records the intended companion scope, gameplay-log evidence, quest followers, image reuse candidates and gaps. [Coverage table](research/companion-mob-coverage.csv) and [all 22 existing Mob images](research/mob-image-inventory.csv) distinguish verified use, guide recommendations and unresolved cases. The huge stone giant is held out because sources conflict about its current charmability.
+
 ## Candidates ready for review
 
 [For Review](For%20Review/README.md) contains 34 race-gender-subrace named candidates, with source/edit notes and the approved bearded Firebeard as the primary female Firebeard. The older beardless source is retained under Alternatives.
