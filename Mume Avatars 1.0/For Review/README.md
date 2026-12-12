@@ -8,6 +8,10 @@ There are **34 main candidates**: 32 character portraits and two Beorning bear f
 
 The [Mounts subfolder](Mounts/README.md) adds all 15 existing mount images with corrected Mount-Species-Variety names, including Dales and Skewbald. They are separate from the character portrait candidates counted above.
 
+## Mobs
+
+The [Mobs subfolder](Mobs/README.md) contains all 22 existing mob images, preserving their source artwork and alpha. These are separate from the 34 character/form candidates and 15 mounts. Only missing mobs need new full-body images from their individual long descriptions.
+
 ## Naming
 
 - Race prefixes use the existing repository convention: `Human`, `Elf`, `Dwarf`, `Hobbit`, `Orc`, `Troll`, plus `Bear` for the transformed form.

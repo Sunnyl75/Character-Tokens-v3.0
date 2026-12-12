@@ -22,6 +22,10 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 
 [For Review / Mounts](For%20Review/Mounts/README.md) contains all 15 mount images with corrected names. The brown-and-white horse uses Skewbald rather than Pinto, and Dales is corrected. Image pixels and alpha are unchanged.
 
+## Existing mob copies
+
+[For Review / Mobs](For%20Review/Mobs/README.md) contains all 22 existing Mob PNGs, with source mappings and hashes. Pixels, dimensions and alpha are preserved. Only the cat filename separators/case and mercenary prefix case are normalised. Existing images remain assigned to their current mobs.
+
 ## Approved image
 
 ![Approved female Firebeard — tight crop](images/Dwarf-F-Firebeard.png)

@@ -120,6 +120,126 @@
     "sha256": "d64ff24f5dd3048dcc1cf1ebf181741277b22fc157f8978d414221ee831aa3e1"
   },
   {
+    "path": "For Review/Mobs/Mob-Bee.png",
+    "size_bytes": 82084,
+    "sha256": "a9ee18fe6fb8252e5669cc61967354026af3edbb064a2e8e4ae3d75f24d9cefc"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Bull-Wild.png",
+    "size_bytes": 82150,
+    "sha256": "ec7e2eea31160f58b9adf09dc7a1bb9cd79607691971231800a183956e5157e6"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Cat-Black-and-White.png",
+    "size_bytes": 78107,
+    "sha256": "41c36fdc67a213f90c0055c673f381bd815aaa06a186fca8f082ccf1d889a817"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Cat.png",
+    "size_bytes": 83398,
+    "sha256": "131f148b59bc949ccd9148ac17eaa2a4fdd4b943a00ad28fd86d58114d0be310"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Crow.png",
+    "size_bytes": 56953,
+    "sha256": "6301ef2f15bcdde8d9e9bf9253c10dbde700f89cb21421e77c30f55fbb31b03b"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Dog-Little.png",
+    "size_bytes": 89203,
+    "sha256": "d1c2e87de0d432792df431271736a83d5305305d6351824256b9a0243e0e2621"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Eagle.png",
+    "size_bytes": 82693,
+    "sha256": "4b168b80149139ab13c4b1d3108a8ac6696790d9ca1fa83439ac84b162789c89"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Falcon.png",
+    "size_bytes": 73575,
+    "sha256": "6f002ee7c5182ea7b038ca93d2c14f0c27f3047293fcf3cce2f3b0d92ba4e935"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Fox.png",
+    "size_bytes": 83329,
+    "sha256": "7ce33ff296ebe699df3a1da8a6e8d7749a38cb7416b9809cf313c242828291e5"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Hawk.png",
+    "size_bytes": 70623,
+    "sha256": "23baae8fc829660d816d5351b19366cfb6beeee2bed7e926f3d16675946111c8"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Lion-Mountain.png",
+    "size_bytes": 87105,
+    "sha256": "50e47998a9ba60f800f6d80890fd6132862a9608decec468ba3edf68b8aed6a7"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Mercenary.png",
+    "size_bytes": 61564,
+    "sha256": "65bce0eb3e620b5c339e566b9c4fd15ca32226b6d23b845e40d538a92895bf89"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Orc-Lithe.png",
+    "size_bytes": 79917,
+    "sha256": "17e91424370541f31af632d33f2e5353ee6b8a93381ee7a028141892d4a618cf"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Pigeon.png",
+    "size_bytes": 66280,
+    "sha256": "d5866d1ca988b137e3e4a6c8f779ef38d9bab900bede7a87f15b02cadf6db525"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Rabbit.png",
+    "size_bytes": 78669,
+    "sha256": "a8826f301e0b9971219214b9a7c991ddd21dac4f9a62eea0a6afb5ffafa6f943"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Rat-Young.png",
+    "size_bytes": 74486,
+    "sha256": "2e03af0deca72287efeb52e6a08d3ace5c68b39ff56f129636fb2060f5f77557"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Shadow.png",
+    "size_bytes": 65761,
+    "sha256": "158288ebb300698895d6989a4acc3770b33f4fbe801b405cc813b530a965a9c4"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Snake-Garden.png",
+    "size_bytes": 95987,
+    "sha256": "7df9ef6c98fe6a975fddd0a432de5db24b54d64c384d5a300c0422dfab1c55d6"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Squirrel-Black.png",
+    "size_bytes": 78622,
+    "sha256": "84bd9b73c0a5d85f94da825f1df72cd51218a6c18aba3ede625389d14c955c5f"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Toad.png",
+    "size_bytes": 83433,
+    "sha256": "9386bd97d7d02ed5abb31cc3303bdd71709bcbaace8b86c8a8ad00170d3f6359"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Warg-Ferocious.png",
+    "size_bytes": 92821,
+    "sha256": "51d64e0d51bf64037e2e27a7115dab1b2064109d00a500f583606680228a5f0b"
+  },
+  {
+    "path": "For Review/Mobs/Mob-Wolf-Black.png",
+    "size_bytes": 73065,
+    "sha256": "f1300e913b1e80bb496f29a839117971de775b4dc8d376694c13634c3934aa41"
+  },
+  {
+    "path": "For Review/Mobs/README.md",
+    "size_bytes": 2540,
+    "sha256": "04155fe856dc5eba0472e91545a707d0c2300a82def39522c59f5307567dedfd"
+  },
+  {
+    "path": "For Review/Mobs/mob-manifest.csv",
+    "size_bytes": 5154,
+    "sha256": "ef3e0d82049a739e7f0b450e83b0dda9c0bae1147b9a10963ec41bf552cfa09f"
+  },
+  {
     "path": "For Review/Mounts/Mount-Horse-Bay.png",
     "size_bytes": 82460,
     "sha256": "6c3b80ce3aa938777aba93ef92a7eb8f64acbdbfb46921b1cddb28f9f3456a56"
@@ -236,8 +356,8 @@
   },
   {
     "path": "For Review/README.md",
-    "size_bytes": 5806,
-    "sha256": "261839e41d84cdfb9f14bd121bb34086a12f78cf737a61037b3fd9386edaaee1"
+    "size_bytes": 6090,
+    "sha256": "f4e7d2ac75156c8bb686bc3bc5c0417408128686f839e8dd70c19dbbddcc89bf"
   },
   {
     "path": "For Review/Troll-F-Cave.png",
@@ -296,8 +416,8 @@
   },
   {
     "path": "README.md",
-    "size_bytes": 5066,
-    "sha256": "57eb8ed7a0f712a93ea0bf517f7495829f60a9363f42729960354af5a6f53091"
+    "size_bytes": 5387,
+    "sha256": "33cb40d2e85fd5455bc2d0aee997e8db45cfc03b24fc8fa6001dea7db3a3a73e"
   },
   {
     "path": "images/Dwarf-F-Firebeard-initial.png",
@@ -356,8 +476,8 @@
   },
   {
     "path": "research/companion-mob-coverage.csv",
-    "size_bytes": 14306,
-    "sha256": "1c7399bacdab23d7a980981d8708e3dfe56d8cc69e48043b2879f544baa6599a"
+    "size_bytes": 14707,
+    "sha256": "3df116a1090053302d5eb75ac4fe3ca4f16bfa72317a047ed3ee8f80a2679754"
   },
   {
     "path": "research/contact-sheets/other-sheet.jpg",
@@ -391,8 +511,8 @@
   },
   {
     "path": "research/mob-image-inventory.csv",
-    "size_bytes": 4535,
-    "sha256": "ddfe8d39c4b778565a4d2bd43f41306d91ac001349b958865cccf5b2a0d3cd7b"
+    "size_bytes": 5275,
+    "sha256": "5b2fd63a213edf119c3321ab8d7971e9a1eafd9b3f55534b0d5938498b3e2727"
   },
   {
     "path": "research/mount-artwork-options.csv",
