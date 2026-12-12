@@ -12,6 +12,10 @@ Research, prompts and image outputs from the MMapper subrace-avatar conversation
 
 [For Review](For%20Review/README.md) contains 34 race-gender-subrace named candidates, with source/edit notes and the approved bearded Firebeard as the primary female Firebeard. The older beardless source is retained under Alternatives.
 
+## Mount copies
+
+[For Review / Mounts](For%20Review/Mounts/README.md) contains all 15 mount images with corrected names. The brown-and-white horse uses Skewbald rather than Pinto, and Dales is corrected. Image pixels and alpha are unchanged.
+
 ## Approved image
 
 ![Approved female Firebeard — tight crop](images/Dwarf-F-Firebeard.png)

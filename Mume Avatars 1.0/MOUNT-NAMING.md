@@ -5,11 +5,15 @@ Confirmed by Lewis on 12 December 2026, including the final clarification about 
 **Use `Mount-Species-Variety.png`.** A number may follow when more than one image represents the same variety.
 
 1. Use the actual MUME mount descriptor where one exists: Dales pony, mountain mule, trained horse, pack horse, horse of the Rohirrim, hungry warg, slavering warg, brown wolf and black steed.
-2. **Where there is no descriptor beyond the species, use the image's visible coat colour or pattern as the variety.** For example, Horse-Bay, Horse-Cream, Horse-Pinto, Pony-Bay and Warg-Brown.
-3. **Do not use `Generic`.** Do not replace a meaningful game descriptor with an inferred coat label: a white Rohirrim horse remains Horse-Rohirrim, and a pinto docile horse remains Horse-Docile.
+2. **Where there is no descriptor beyond the species, use the image's visible coat colour or pattern as the variety.** For example, Horse-Bay, Horse-Cream, Horse-Skewbald, Pony-Bay and Warg-Brown.
+3. **Do not use `Generic`.** Do not replace a meaningful game descriptor with an inferred coat label: a white Rohirrim horse remains Horse-Rohirrim, and a skewbald docile horse remains Horse-Docile.
 4. Keep known game names ahead of visual fallbacks when implementing matching. A coat-labelled option is a visual alternative for the species, not evidence that the game uses that colour in the mobile's name. This commit changes assets and documentation, not MMapper's lookup code.
 5. `Mount-Steed-Black.png` retains the actual game words “black steed”; Black is an existing game descriptor here. It is not a newly invented colour label.
 6. `Dale` was a spelling mistake: **Dales** is the corrected variety.
+
+## British coat terminology in avatar copies
+
+Use **Skewbald**, rather than Pinto, for the brown-and-white horse avatar: `For Review/Mounts/Mount-Horse-Skewbald.png`. Piebald is the black-and-white term. The legacy source remains `Tokens/Mount-Horse-Pinto.png`; the migration table below records the earlier source-file naming step. New avatar copies use Skewbald.
 
 ## Filename migration
 

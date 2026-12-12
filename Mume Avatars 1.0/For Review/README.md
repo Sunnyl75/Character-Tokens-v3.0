@@ -4,6 +4,10 @@ Copied 12 December 2026. These are actual image copies, named **race-gender-subr
 
 There are **34 main candidates**: 32 character portraits and two Beorning bear forms. The approved bearded female Firebeard is the main `Dwarf-F-Firebeard.png`; its older beardless source is kept separately under `Alternatives/`.
 
+## Mounts
+
+The [Mounts subfolder](Mounts/README.md) adds all 15 existing mount images with corrected Mount-Species-Variety names, including Dales and Skewbald. They are separate from the character portrait candidates counted above.
+
 ## Naming
 
 - Race prefixes use the existing repository convention: `Human`, `Elf`, `Dwarf`, `Hobbit`, `Orc`, `Troll`, plus `Bear` for the transformed form.
