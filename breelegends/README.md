@@ -13,6 +13,10 @@ Approved character portraits for the comic, retained at their native 1254 × 125
 | Glimmerglammer | [Glimmerglammer.png](Glimmerglammer.png) | Female elf archer; ears remain beneath her intact green hood; leather armour and quiver. |
 | GötFåkr | [GötFåkr.png](GötFåkr.png) | Copper beard with two bound braids; helmet, steel plate and mail. |
 | Tatertot | [Tatertot.png](Tatertot.png) | Cheeky adult hobbit; green cloak, small steel shoulder plates and mail. |
+| Domino | [Domino.png](Domino.png) | Broad bald troll, heavy tusks and chainmail. |
+| Bop | [Bop.png](Bop.png) | Grey wisps, veteran’s knowing expression, plate armour and red diamond badge. |
+| Purpetrator | [Purpetrator.png](Purpetrator.png) | Purple horned helmet and spiked plate, black fur cloak. |
+| Old Edda | [Old-Edda.png](Old-Edda.png) | Mischievous female troll cook, stained chef hat and apron, amber eyes and tooth necklace. |
 
 The four good-side adventurers use their usual armour and cloaks. Their blue corpse-recovery pyjamas are situational and are not token costumes. The latest four use clearer comic ink and broader illustrated shading; avoid drifting into lifelike skin, hair and material rendering in future portraits.
 
