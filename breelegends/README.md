@@ -17,9 +17,15 @@ Approved character portraits for the comic, retained at their native 1254 × 125
 | Bop | [Bop.png](Bop.png) | Grey wisps, veteran’s knowing expression, plate armour and red diamond badge. |
 | Purpetrator | [Purpetrator.png](Purpetrator.png) | Purple horned helmet and spiked plate, black fur cloak. |
 | Old Edda | [Old-Edda.png](Old-Edda.png) | Mischievous female troll cook, stained chef hat and apron, amber eyes and tooth necklace. |
+| Ranzid | [Ranzid.png](Ranzid.png) | Bald lean orc, hooked nose, sly grin and dark battered armour. |
+| Zagger | [Zagger.png](Zagger.png) | Broad-faced hooded orc, crossed straps and plain bronze disc. |
+| Newmän | [Newman.png](Newman.png) | Cheerful human novice, brown cap, freckles and cream laced tunic. |
+| Norman | [Norman.png](Norman.png) | Newmän’s real-world player, grey hair and short beard, glasses and blue checked fleece-collared pyjamas. |
 
-The four good-side adventurers use their usual armour and cloaks. Their blue corpse-recovery pyjamas are situational and are not token costumes. The latest four use clearer comic ink and broader illustrated shading; avoid drifting into lifelike skin, hair and material rendering in future portraits.
+The four good-side adventurers use their usual armour and cloaks. Their blue corpse-recovery pyjamas are situational and are not token costumes. The portraits from the revised adventuring party onward use clearer comic ink and broader illustrated shading; avoid drifting into lifelike skin, hair and material rendering in future portraits.
 
 Newmän is the in-game novice. His real-world player is named **Norman**; they are separate character designs.
+
+Reference-backed cast still awaiting new tokens: Norman’s wife (reference labelled “Newman’s wife”), Jellyfinger (Jabarar), Peg (Meg), and Roll-on (Rogon).
 
 Approved by Lewis for publication on 13 December 2026. Superseded and unapproved drafts are not included in this folder. The legacy `Tokens/` assets are unchanged.
